@@ -36,3 +36,12 @@
   .cover img { min-height: 0; height: auto; aspect-ratio: 2 / 1; }
   .front .entry-list { gap: 0; }
 }
+
+.front .support { border-top: 1px solid #c8bfb2; padding: 32px 0 38px; }
+.support p, .support ol { max-width: 46rem; line-height: 1.65; }
+.support ol { padding-left: 1.35em; }
+.support li { margin-bottom: .65em; }
+.support .price { color: var(--accent); font-size: 1.18rem; }
+.support .checkout { background: var(--ink); color: var(--paper); padding: .9rem 1.2rem; }
+.support .checkout:not([hidden]) { display: inline-block; }
+.support [data-subscription-status] { color: #514840; }

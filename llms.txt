@@ -13,7 +13,7 @@ Tagline: Built for you. Built with you.
 - [How UNIO Works](https://unio.today/how-it-works.html): Explanation of the proposed revenue cycle, 50/50 profit allocation and illustrative calculation.
 - [UNIO FAQ](https://unio.today/faq.html): Answers to common questions, including membership, guarantees, governance and development stage.
 - [The UNIO Journal](https://unio.today/): Founder’s letters, economic workings and reader questions. Also available [in Spanish](https://unio.today/es).
-- [Register interest](https://unio.today/the-project.html#register): Expression-of-interest form.
+- [Support the work](https://unio.today/#subscribe): Optional £5 monthly Journal subscription and the plan to begin a pilot at 1,000 active paying subscribers.
 - [Founder's personal message](https://unio.today/message.html): Founder motivation and the reason for starting in Liverpool.
 - [Privacy notice](https://unio.today/privacy.html): Personal data handling for expressions of interest.
 - [Late Night Driving](https://unio.today/late-night-driving.html): Music selection reflecting UNIO's atmosphere.
@@ -35,6 +35,6 @@ Tagline: Built for you. Built with you.
 
 ## Important qualifications
 
-UNIO is still being developed. No membership, financial return, profit distribution, or service availability should be inferred from these proposals. Registering interest is not joining a profit-sharing scheme. Details may evolve as legal, financial and operational arrangements are established.
+UNIO is still being developed. No membership, financial return, profit distribution, or service availability should be inferred from these proposals. The Journal subscription does not create a right to profit sharing. Details may evolve as legal, financial and operational arrangements are established.
 
 For the latest authoritative information, consult the public pages above.
