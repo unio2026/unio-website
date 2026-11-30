@@ -79,14 +79,6 @@
       "destination": "/admin.html"
     },
     {
-      "source": "/journal",
-      "destination": "/journal/index.html"
-    },
-    {
-      "source": "/es/journal",
-      "destination": "/es/journal/index.html"
-    },
-    {
       "source": "/journal/i-dont-hate-profit",
       "destination": "/journal/i-dont-hate-profit.html"
     },
@@ -109,6 +101,36 @@
     {
       "source": "/es/journal/a-business-designed-not-to-extract-wealth",
       "destination": "/es/journal/a-business-designed-not-to-extract-wealth.html"
+    },
+    {
+      "source": "/journal/what-i-owe-you-as-a-reader",
+      "destination": "/journal/what-i-owe-you-as-a-reader.html"
+    },
+    {
+      "source": "/es/journal/what-i-owe-you-as-a-reader",
+      "destination": "/es/journal/what-i-owe-you-as-a-reader.html"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/journal",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/journal/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/es/journal",
+      "destination": "/es",
+      "permanent": true
+    },
+    {
+      "source": "/es/journal/index.html",
+      "destination": "/es",
+      "permanent": true
     }
   ]
 }
