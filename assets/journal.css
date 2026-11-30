@@ -1,1 +1,43 @@
-:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#101010;color:#f2f1ed;font-family:Arial,Helvetica,sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}a:focus-visible{outline:2px solid #eee;outline-offset:5px}.top{max-width:1120px;margin:auto;padding:27px 6%;display:flex;justify-content:space-between;gap:20px;align-items:center}.logo{font-size:25px;letter-spacing:.3em;font-weight:700}.links{display:flex;gap:24px;flex-wrap:wrap;font-size:13px}.hero{background:linear-gradient(90deg,rgba(0,0,0,.78),rgba(0,0,0,.28)),url('/assets/coastal-road.jpg') center 53%/cover;min-height:320px;display:flex;align-items:end}.hero-inner{width:100%;max-width:1120px;margin:auto;padding:72px 6% 52px}.eyebrow{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#bbb}h1{font-weight:400;letter-spacing:-.045em;line-height:1.08;font-size:clamp(37px,5vw,66px);max-width:850px;margin:16px 0}p{line-height:1.8}.intro{font-size:20px;color:#ddd;max-width:730px}.main{max-width:900px;margin:auto;padding:65px 6% 90px}.entry{border-top:1px solid #4a4a4a;padding:33px 0}.entry h2{font-size:clamp(26px,3vw,38px);font-weight:400;letter-spacing:-.035em;line-height:1.15;margin:12px 0}.entry p{color:#bcbcbc}.read{display:inline-block;margin-top:12px;border-bottom:1px solid #aaa;padding-bottom:5px}.article{max-width:780px;margin:auto;padding:65px 6% 100px}.article p{font-size:18px;line-height:1.85;margin:0 0 25px}.article p.emphasis{font-size:22px;color:#fff}.meta{font-size:12px;letter-spacing:.1em;color:#aaa;text-transform:uppercase}.back{display:inline-block;margin-bottom:35px;color:#ccc;font-size:13px}.footer{border-top:1px solid #333;padding:30px 6%;text-align:center;font-size:12px;color:#aaa}@media(max-width:600px){.top{align-items:flex-start}.links{gap:12px}.article p{font-size:17px}.hero{min-height:280px}}
+:root {
+  color-scheme: light;
+  --paper: #f6f1e8;
+  --ink: #24201c;
+  --muted: #62554b;
+  --accent: #903b27;
+  --rule: #c9baaa;
+  --sand: #eae0d1;
+  --serif: Georgia, 'Times New Roman', serif;
+  --column: min(1120px, 90%);
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: Arial, Helvetica, sans-serif; }
+a { color: inherit; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.top { width: var(--column); margin: auto; padding: 17px 0; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 4px 20px; border-bottom: 1px solid var(--rule); }
+.logo { font-size: 1.45rem; letter-spacing: .25em; font-weight: 700; text-decoration: none; }
+.links { display: flex; flex-wrap: wrap; gap: 0 clamp(12px, 2.5vw, 28px); font-size: .91rem; }
+.links a { padding-block: 8px; text-decoration: none; }
+.links a:hover, .links a[aria-current] { text-decoration: underline; text-underline-offset: .3em; }
+.links a[hreflang] { color: var(--accent); }
+.read { display: inline-block; color: var(--accent); font-weight: 600; text-underline-offset: .24em; padding-block: .35rem; }
+.meta, .eyebrow { font-size: .72rem; line-height: 1.55; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.footer { width: var(--column); margin: auto; border-top: 1px solid var(--rule); padding: 22px 0 28px; color: var(--muted); font-size: .85rem; }
+.issue-header { padding: clamp(28px, 5vw, 60px) 0 25px; width: var(--column); margin: auto; }
+.issue-header > * { max-width: 700px; margin-inline: auto; }
+.issue-header h1 { font: 400 clamp(2.55rem, 6vw, 5.1rem)/1 var(--serif); letter-spacing: -.045em; margin-block: .22em; }
+.issue-header .intro { font: 400 clamp(1.2rem, 2.4vw, 1.55rem)/1.4 var(--serif); color: var(--muted); margin-block: 0 .6em; }
+.issue-header .byline { font-size: .83rem; }
+.issue-cover { display: block; width: min(900px, 90%); height: auto; aspect-ratio: 2.12; object-fit: cover; margin-inline: auto; }
+.article { width: min(680px, 90%); margin: auto; padding: clamp(25px, 5vw, 46px) 0 55px; font: 400 clamp(1.13rem, 2.2vw, 1.24rem)/1.68 var(--serif); }
+.article h2, .article h3 { font-weight: 400; line-height: 1.2; margin-top: 1.35em; }
+.article p { margin: 0 0 1em; }
+.article li + li { margin-top: .4em; }
+.article .emphasis { font-size: 1.2em; color: var(--accent); }
+.article blockquote { margin: 1.35em 0; padding-left: .9em; border-left: 2px solid var(--accent); font-size: 1.22em; line-height: 1.35; }
+.article .signature { font-style: italic; color: var(--accent); }
+.article .read { font: 600 .91rem/1.4 Arial, Helvetica, sans-serif; }
+.issue-reply { border-top: 1px solid var(--rule); padding-top: 1em; margin-top: 1.7em; }
+@media (max-width: 520px) {
+  .top { padding-block: 12px; }
+  .issue-cover { aspect-ratio: 1.55; }
+}

@@ -1,0 +1,7 @@
+/* Align the supporting pages with the Journal while preserving their layouts. */
+body > header { flex-wrap: wrap; gap: 8px 20px; }
+body > header nav { flex-wrap: wrap; }
+body > header a { text-underline-offset: .25em; }
+body > header a[hreflang] { text-decoration: underline; }
+main h1, main h2 { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; }
+main a:focus-visible, body > header a:focus-visible, main button:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
