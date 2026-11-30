@@ -54,7 +54,7 @@ async function countSubscribers(key, price) {
           !subscription.cancel_at_period_end && !subscription.cancel_at && !subscription.canceled_at &&
           !subscription.pause_collection && typeof subscription.customer === 'string' &&
           invoice?.livemode === true && invoice.status === 'paid' &&
-          invoice.currency === 'gbp' && invoice.amount_paid > 0) {
+          invoice.amount_paid > 0) {
         customers.add(subscription.customer);
       }
     }
