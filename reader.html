@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>UNIO</title>
+  <link rel="icon" href="/favicon.ico">
+  <link rel="stylesheet" href="/assets/journal.css">
+  <script type="module" src="/assets/journal-reader.js"></script>
+</head>
+<body>
+<header class="top">
+  <a class="logo" id="home" href="/">UNIO</a>
+  <a id="language" href="?lang=es" lang="es">Español</a>
+</header>
+<main class="article" id="reader">
+  <h1 id="heading">UNIO</h1>
+  <article id="issue" hidden>
+    <figure><img id="cover" width="960" height="640" style="max-width:100%;height:auto" decoding="async"></figure>
+    <p id="preview"></p>
+    <div id="body"></div>
+  </article>
+  <p role="status" id="status"></p>
+  <form id="sign-in" hidden>
+    <p><label for="email" id="email-label"></label><br><input id="email" type="email" maxlength="254" autocomplete="email" required></p>
+    <p id="verification" hidden><label for="code" id="code-label"></label><br><input id="code" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" autocomplete="one-time-code"></p>
+    <button id="submit" type="submit"></button>
+  </form>
+  <p>
+    <button id="checkout" type="button" hidden></button>
+    <button id="portal" type="button" hidden></button>
+    <button id="logout" type="button" hidden></button>
+  </p>
+  <section id="archive" hidden aria-labelledby="archive-title">
+    <h2 id="archive-title"></h2>
+    <div id="archive-entries"></div>
+  </section>
+  <a id="privacy" href="/privacy.html"></a>
+</main>
+</body>
+</html>

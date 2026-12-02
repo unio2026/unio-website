@@ -42,3 +42,29 @@ collections and non-live records. If Stripe is unavailable, pagination is
 incomplete or configuration is absent, the site shows a localized verification
 message and keeps the number and bar hidden. Successful counts are cached for
 five minutes. Checkout stays independent of the count.
+
+## Subscriber access preview
+
+The reader routes on the subscriber-access branch are disabled unless
+`UNIO_READER_ENABLED=true` and all required settings are present. Keep the
+current live Payment Link in use while testing. Use an isolated Supabase
+project and Stripe sandbox for a Vercel preview.
+
+- Apply the journal access migration in the test database. Configure Supabase
+  Auth email delivery and a bilingual email template containing
+  `{{ .Token }}`, then verify email delivery to a normal reader address.
+- Set `UNIO_READER_ORIGIN` to the preview's HTTPS origin and set
+  `UNIO_READER_SUPABASE_URL`, `UNIO_READER_SUPABASE_PUBLISHABLE_KEY` and
+  `UNIO_READER_SUPABASE_SERVICE_KEY`. Store the service key as a sensitive
+  server-side environment variable.
+- Configure `UNIO_READER_STRIPE_KEY` with a restricted sandbox key,
+  `UNIO_READER_STRIPE_PRICE_ID` with the sandbox £5 monthly price and
+  `UNIO_READER_STRIPE_PORTAL_ID` with a portal configuration that permits
+  cancellation and payment-method management.
+- Register `/api/journal-reader?action=webhook` as a sandbox event destination
+  for the lifecycle events listed in the handler. Set the signing secret as
+  the sensitive server-side `UNIO_READER_STRIPE_WEBHOOK_SECRET`.
+- Verify the complete preview flow using only test payments and fictional
+  content. Keep unpublished content and approval records in Supabase. Create
+  drafts before recording founder approval and publishing a specific version.
+  Editing the content clears both approval and publication.
