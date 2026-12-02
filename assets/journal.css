@@ -41,3 +41,17 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outli
   .top { padding-block: 12px; }
   .issue-cover { aspect-ratio: 1.55; }
 }
+
+.issue-header .byline {
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+}
+.byline-portrait {
+  display: block;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 19%;
+}

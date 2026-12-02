@@ -47,3 +47,19 @@
   .front .links { width: 100%; gap: 0 14px; }
 }
 .subscriber-progress progress[hidden] { display: none; }
+
+.conversation {
+  display: grid;
+  grid-template-columns: clamp(6rem, 19vw, 10rem) minmax(0, 1fr);
+  gap: clamp(16px, 4vw, 40px);
+  align-items: center;
+}
+.conversation-portrait {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+@media (max-width: 495px) {
+  .conversation { grid-template-columns: 1fr; }
+  .conversation-portrait { width: 7rem; }
+}

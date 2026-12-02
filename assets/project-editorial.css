@@ -5,3 +5,17 @@ body > header a { text-underline-offset: .25em; }
 body > header a[hreflang] { text-decoration: underline; }
 main h1, main h2 { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; }
 main a:focus-visible, body > header a:focus-visible, main button:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+
+.founder-portrait {
+  max-width: 22rem;
+  margin: clamp(1.5rem, 4vw, 3rem) 0;
+}
+.founder-portrait-image {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.founder-portrait figcaption {
+  margin-top: .6rem;
+  font-size: .85rem;
+}
