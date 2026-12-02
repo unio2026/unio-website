@@ -28,21 +28,6 @@ feed and localized captions and alt text. Publish only after both articles are
 confirmed live. Check both the scheduled and published queues for the slug
 before posting. Use the existing weekly automation and existing account routes.
 
-## Paying subscriber count
-
-`/api/subscriber-progress` uses Vercel-only `UNIO_STRIPE_READ_KEY` (a live
-restricted read key with access to subscriptions and their latest invoices)
-and `UNIO_STRIPE_JOURNAL_PRICE_ID` (the dedicated live Stripe Price ID behind
-the existing UNIO Journal £5 monthly Payment Link). Verify that this price ID
-is exclusive to the Journal before configuring it. Never add the key to source
-control or the browser. The endpoint returns only the aggregate or null.
-It counts distinct Stripe customers with an active eligible subscription and
-a paid, positive latest invoice, and excludes scheduled cancellations, paused
-collections and non-live records. If Stripe is unavailable, pagination is
-incomplete or configuration is absent, the site shows a localized verification
-message and keeps the number and bar hidden. Successful counts are cached for
-five minutes. Checkout stays independent of the count.
-
 ## Subscriber access preview
 
 The reader routes on the subscriber-access branch are disabled unless
