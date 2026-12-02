@@ -63,3 +63,55 @@
   .conversation { grid-template-columns: 1fr; }
   .conversation-portrait { width: 7rem; }
 }
+
+.front .masthead {
+  grid-template-columns: 1fr;
+  gap: 16px;
+  padding-block: clamp(30px, 5vw, 62px);
+}
+.front h1 {
+  max-width: 17ch;
+  font-size: clamp(2.65rem, 7.4vw, 6.5rem);
+  line-height: 1;
+}
+.front .masthead p {
+  font-size: clamp(1rem, 2vw, 1.2rem);
+}
+.journal-skip {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 5;
+  padding: 10px 14px;
+  background: var(--paper);
+}
+.journal-skip:not(:focus) {
+  clip-path: inset(50%);
+}
+.journal-topics {
+  border-top: 1px solid var(--rule);
+  padding-block: 28px 36px;
+}
+.topic-list {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+.topic-list > div {
+  border-top: 1px solid var(--rule);
+  padding-top: 13px;
+}
+.topic-list h3 {
+  font-size: clamp(1.2rem, 2.3vw, 1.65rem);
+  margin: 0 0 8px;
+}
+.topic-list p {
+  color: var(--muted);
+  margin: 0 0 8px;
+}
+@media (max-width: 740px) {
+  .topic-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 360px) {
+  .topic-list { grid-template-columns: 1fr; }
+}
