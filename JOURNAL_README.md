@@ -2,9 +2,17 @@
 
 The English and Spanish Journal homepages are `index.html` (/) and `es.html` (/es). The former Journal index URLs redirect to these homepages. Article URLs stay under /journal/ and /es/journal/.
 
-For each publication, add both article pages and their rewrites in `vercel.json`, update the featured article and archive on both homepages, and add both URLs to `sitemap.xml`. Keep the other archive entries accessible. Preserve the voluntary subscription sections (/#subscribe and /es#suscribete), reader contact and project resources. Update subscriber figures only from verified billing data.
+For each publication, add both article pages and their rewrites in `vercel.json`, update the featured article and archive on both homepages, and add both URLs to `sitemap.xml`. Keep the other archive entries accessible. Preserve the voluntary subscription sections (/#subscribe and /es#suscribete), reader contact and project resources. Keep subscriber milestones and progress counters off the Journal.
 
-The editorial focus is the relationship between the founder and the reader. Cover the founder’s motivations, the philosophy behind UNIO, worked examples, operating rules, failures and trade-offs. Treat questions and corrections from readers as material to revisit in later issues. Publish in both English and natural Latin American Spanish.
+## Editorial voice
+
+Write as Cae talking to one reader across a table. Use plain English and natural Latin American Spanish with a light Venezuelan inflection where it fits. Give the opening a concrete scene, a specific observation, or a question the reader can picture. Get to the idea early and let one real tension carry the piece.
+
+- Give the headline a specific stake and deliver on it in the article. The homepage teaser should add a detail or question the headline leaves open.
+- Make the argument tangible with one well-chosen example, calculation, or piece of evidence. Mark hypothetical examples and proposals plainly.
+- Say where Cae stands when the position is established. Give the strongest reasonable objection room and name the trade-off. Use dry humour where it comes naturally.
+- End on a consequence or a genuine question worth answering. Avoid forced questions, stock introductions, and claims about the reader or Cae that you cannot verify.
+- Public themes can range across life and ideas. Personal experiences, intimate views, and their public previews require founder approval. Keep public articles free and the £5 monthly subscription voluntary.
 
 To enable checkout, configure `UNIO_SUBSCRIPTION_PAYMENT_LINK` in the production Vercel project with the live Stripe Payment Link for the UNIO Journal’s £5 GBP monthly recurring price, then redeploy. Confirm the price, billing interval, cancellation arrangements, and merchant on the hosted checkout before enabling it.
 
@@ -26,4 +34,4 @@ generated scenes as illustrations, not evidence from the pilot. For Instagram,
 derive both editions from the same article art, with a crop suitable for the
 feed and localized captions and alt text. Publish only after both articles are
 confirmed live. Check both the scheduled and published queues for the slug
-before posting. Use the existing weekly automation and existing account routes.
+before posting. Use the existing twice-weekly automation and existing account routes.
