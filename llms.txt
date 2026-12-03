@@ -1,6 +1,6 @@
-# Cae Schlick’s blog at unio.today
+# UNIO · Cae Schlick’s personal blog
 
-> unio.today is the bilingual personal blog of Cae Schlick. Cae writes about money, business, films, cars, society, Venezuela, and whatever else he has something to say about. UNIO, his Liverpool-based business initiative in development, is one subject within the blog.
+> UNIO is the bilingual personal blog of Cae Schlick at unio.today. Cae writes about money, business, films, cars, society, Venezuela, and whatever else he has something to say about. UNIO, his Liverpool-based business initiative in development, is one subject within the blog.
 
 - [Cae’s blog in English](https://unio.today/)
 - [El blog de Cae en español](https://unio.today/es)
