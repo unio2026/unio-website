@@ -94,19 +94,56 @@
   .conversation-contact { margin-top: 9px; font-size: .9rem; }
 }
 
+
+.front .top {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 0 clamp(14px, 3vw, 36px);
+  padding-block: 10px;
+}
+.front .top .links { justify-self: end; }
+.front-language {
+  grid-column: 3;
+  grid-row: 1;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--accent);
+  font-size: .86rem;
+  text-underline-offset: .28em;
+}
+.front .top .links a { display: flex; align-items: center; min-height: 44px; }
 .front .masthead {
-  grid-template-columns: 1fr;
-  gap: 16px;
-  padding-block: clamp(30px, 5vw, 62px);
+  grid-template-columns: minmax(0, 1fr) minmax(15rem, 32%);
+  gap: clamp(22px, 5vw, 72px);
+  padding-block: clamp(28px, 5vw, 66px);
 }
 .front h1 {
-  max-width: 17ch;
-  font-size: clamp(2.65rem, 7.4vw, 6.5rem);
-  line-height: 1;
+  max-width: 19ch;
+  font-size: clamp(2.15rem, 6.4vw, 6.15rem);
+  line-height: 1.03;
+  text-wrap: balance;
 }
 .front .masthead p {
-  font-size: clamp(1rem, 2vw, 1.2rem);
+  font-size: clamp(.98rem, 1.65vw, 1.16rem);
+  line-height: 1.55;
+  border-left: 2px solid var(--accent);
+  padding-left: 14px;
 }
+@media (max-width: 740px) {
+  .front .top { grid-template-columns: minmax(0, 1fr) auto; padding-block: 4px; }
+  .front-language { grid-column: 2; }
+  .front .top .links {
+    grid-column: 1 / -1;
+    justify-self: stretch;
+    width: auto;
+    gap: 0 clamp(10px, 3vw, 22px);
+    font-size: clamp(.8rem, 3.5vw, .92rem);
+  }
+  .front .masthead { grid-template-columns: 1fr; gap: 15px; }
+  .cover img { grid-row: 1; aspect-ratio: 2.15 / 1; }
+}
+
 .journal-skip {
   position: absolute;
   top: 12px;
