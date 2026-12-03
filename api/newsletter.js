@@ -24,7 +24,10 @@ function readToken(token, lang) {
 }
 
 async function resend(path, body, idempotencyKey) {
-  const headers = { Authorization: 'Bearer ' + process.env.RESEND_API_KEY, 'Content-Type': 'application/json' };
+  const key = path === '/emails'
+    ? process.env.RESEND_API_KEY
+    : process.env.UNIO_RESEND_CONTACTS_API_KEY || process.env.RESEND_API_KEY;
+  const headers = { Authorization: 'Bearer ' + key, 'Content-Type': 'application/json' };
   if (idempotencyKey) headers['Idempotency-Key'] = idempotencyKey;
   return fetch('https://api.resend.com' + path, {
     method: body ? 'POST' : 'GET', headers, body: body ? JSON.stringify(body) : undefined,
@@ -72,12 +75,12 @@ export default async function handler(req, res) {
         // A confirmed request may add a language, but must respect a prior global opt-out.
         if (contact.unsubscribed) return page(409, '<p>' + t.error + '</p>');
         const added = await resend('/contacts/' + encodeURIComponent(contact.id) + '/segments/' + encodeURIComponent(segment), {});
-        if (!added.ok && added.status !== 409) throw Error('Resend segment assignment failed');
+        if (!added.ok && added.status !== 409) throw Error('Resend segment assignment failed (' + added.status + ')');
       } else if (existing.status === 404) {
         const created = await resend('/contacts', { email, segments: [{ id: segment }] });
-        if (!created.ok) throw Error('Resend contact creation failed');
+        if (!created.ok) throw Error('Resend contact creation failed (' + created.status + ')');
       } else {
-        throw Error('Resend contact lookup failed');
+        throw Error('Resend contact lookup failed (' + existing.status + ')');
       }
       return page(200, '<p>' + t.done + '</p>');
     }
@@ -93,7 +96,7 @@ export default async function handler(req, res) {
     if (!sent.ok) throw Error('Resend confirmation email failed');
     return page(200, '<p>' + t.check + '</p>');
   } catch (error) {
-    console.error('Newsletter provider request failed', error.name);
+    console.error('Newsletter provider request failed', /^Resend (?:segment assignment|contact creation|contact lookup) failed \(\d{3}\)$/.test(error.message) ? error.message : error.name);
     return page(502, '<p>' + t.error + '</p>');
   }
 }
