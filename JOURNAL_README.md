@@ -1,8 +1,14 @@
-# UNIO Journal
+# Cae Schlick’s blog at unio.today
 
 The English and Spanish Journal homepages are `index.html` (/) and `es.html` (/es). The former Journal index URLs redirect to these homepages. Article URLs stay under /journal/ and /es/journal/.
 
 For each publication, add both article pages and their rewrites in `vercel.json`, update the featured article and archive on both homepages, and add both URLs to `sitemap.xml`. Keep the other archive entries accessible. Preserve the voluntary subscription sections (/#subscribe and /es#suscribete), reader contact and project resources. Keep subscriber milestones and progress counters off the Journal.
+
+## Editorial direction
+
+unio.today is Cae Schlick’s bilingual personal blog. Cae is the author and the reason to return. Follow what he has a firm observation, argument, or good question about this week. Money, business, films, cars, society, Venezuela, music, philosophy, and other interests can each carry an issue. UNIO is a project Cae is building and can be the subject when there is something specific to say about it. Keep its resources below the writing and reader sections on the homepage. Keep the internal list of subjects out of the public navigation and homepage.
+
+For the next issue, choose a public subject outside the UNIO project to establish the broader direction.
 
 ## Editorial voice
 

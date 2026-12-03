@@ -1,21 +1,18 @@
-# UNIO
+# Cae Schlick’s blog at unio.today
 
-> UNIO is a Liverpool-based initiative in development, founded by Cae Schlick, to explore a business system in which customers and workers benefit from the value they help create.
+> unio.today is the bilingual personal blog of Cae Schlick. Cae writes about money, business, films, cars, society, Venezuela, and whatever else he has something to say about. UNIO, his Liverpool-based business initiative in development, is one subject within the blog.
 
-Official website: https://unio.today/
-Status: Initiative in development; not an operational profit-distribution or investment scheme.
-Location: Liverpool, United Kingdom.
-Tagline: Built for you. Built with you.
+- [Cae’s blog in English](https://unio.today/)
+- [El blog de Cae en español](https://unio.today/es)
+- [Support the blog](https://unio.today/#subscribe): Optional £5 monthly subscription.
+- [Privacy notice](https://unio.today/privacy.html)
 
-## Authoritative pages
+## The UNIO project
 
 - [What is UNIO?](https://unio.today/about.html): Clear explanation of the purpose, proposed model, non-extraction principle and development stage.
 - [How UNIO Works](https://unio.today/how-it-works.html): Explanation of the proposed revenue cycle, 50/50 profit allocation and illustrative calculation.
 - [UNIO FAQ](https://unio.today/faq.html): Answers to common questions, including membership, guarantees, governance and development stage.
-- [The UNIO Journal](https://unio.today/): Founder’s letters, economic workings and reader questions. Also available [in Spanish](https://unio.today/es).
-- [Support the work](https://unio.today/#subscribe): Optional £5 monthly subscription supporting the independent Journal.
 - [Founder's personal message](https://unio.today/message.html): Founder motivation and the reason for starting in Liverpool.
-- [Privacy notice](https://unio.today/privacy.html): Personal data handling for expressions of interest.
 - [Late Night Driving](https://unio.today/late-night-driving.html): Music selection reflecting UNIO's atmosphere.
 
 ## Explore the wider subjects
