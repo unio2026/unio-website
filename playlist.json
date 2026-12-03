@@ -1,47 +1,23 @@
 {
   "title": "Midnight Cruising",
   "subtitle": "A soundtrack for taking the long way home.",
-  "duration": "3 hours 29 minutes",
+  "duration": "3 hours 44 minutes",
   "tracks": [
     {
-      "title": "Right",
-      "artist": "Khruangbin"
-    },
-    {
-      "title": "B-Side",
-      "artist": "Khruangbin & Leon Bridges"
-    },
-    {
-      "title": "Show Me How",
-      "artist": "Men I Trust"
-    },
-    {
-      "title": "Way With Words",
-      "artist": "Bahamas"
+      "title": "Dreams",
+      "artist": "Vanilla"
     },
     {
       "title": "Water Flow",
       "artist": "Klyne"
     },
     {
-      "title": "Winter Sun",
-      "artist": "Ego Ella May"
-    },
-    {
-      "title": "Back In Love",
-      "artist": "LEISURE"
-    },
-    {
-      "title": "Lauren",
-      "artist": "Men I Trust"
-    },
-    {
-      "title": "Dreams",
-      "artist": "Vanilla"
-    },
-    {
       "title": "Fading (feat. Amaria)",
       "artist": "Elijah Fox"
+    },
+    {
+      "title": "Her",
+      "artist": "The American Dawn"
     },
     {
       "title": "Impurities",
@@ -64,6 +40,18 @@
       "artist": "Little Dragon"
     },
     {
+      "title": "Way With Words",
+      "artist": "Bahamas"
+    },
+    {
+      "title": "Winter Sun",
+      "artist": "Ego Ella May"
+    },
+    {
+      "title": "Back In Love",
+      "artist": "LEISURE"
+    },
+    {
       "title": "Don’t Smile",
       "artist": "Sabrina Carpenter"
     },
@@ -72,8 +60,24 @@
       "artist": "Jaco Jaco"
     },
     {
+      "title": "Safe",
+      "artist": "JP Saxe"
+    },
+    {
       "title": "Blessed",
       "artist": "August Charles"
+    },
+    {
+      "title": "Show Me How",
+      "artist": "Men I Trust"
+    },
+    {
+      "title": "Redbone",
+      "artist": "Lofi Fruits Music & Chill Fruits Music"
+    },
+    {
+      "title": "Redbone",
+      "artist": "Childish Gambino"
     },
     {
       "title": "Business Solutions",
@@ -122,6 +126,14 @@
     {
       "title": "Flower Moon",
       "artist": "Durand Jones & The Indications"
+    },
+    {
+      "title": "Darlin'",
+      "artist": "Jean Dawson"
+    },
+    {
+      "title": "Rabbit",
+      "artist": "The Neighbourhood"
     },
     {
       "title": "Something About Us",
@@ -176,8 +188,16 @@
       "artist": "The Internet"
     },
     {
+      "title": "B-Side",
+      "artist": "Khruangbin & Leon Bridges"
+    },
+    {
       "title": "Tieduprightnow",
       "artist": "Parcels"
+    },
+    {
+      "title": "Lauren",
+      "artist": "Men I Trust"
     },
     {
       "title": "Hunnybee",
@@ -200,28 +220,24 @@
       "artist": "Jungle"
     },
     {
-      "title": "Her",
-      "artist": "The American Dawn"
+      "title": "Loser",
+      "artist": "Tame Impala"
     },
     {
-      "title": "Safe",
-      "artist": "JP Saxe"
+      "title": "Lonely",
+      "artist": "Janet Jackson"
     },
     {
-      "title": "Redbone",
-      "artist": "Lofi Fruits Music & Chill Fruits Music"
+      "title": "Kiss of Life",
+      "artist": "Sade"
     },
     {
-      "title": "Redbone",
-      "artist": "Childish Gambino"
+      "title": "That's The Way Love Goes",
+      "artist": "Janet Jackson"
     },
     {
-      "title": "Darlin'",
-      "artist": "Jean Dawson"
-    },
-    {
-      "title": "Rabbit",
-      "artist": "The Neighbourhood"
+      "title": "new life forms",
+      "artist": "Kelela & Fousheé"
     }
   ]
 }
