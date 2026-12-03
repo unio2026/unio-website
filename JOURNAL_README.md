@@ -6,7 +6,7 @@ For each publication, add both article pages and their rewrites in `vercel.json`
 
 ## Editorial direction
 
-UNIO is Cae Schlick’s bilingual personal blog at unio.today. Cae is the author and the reason to return. Follow what he has a firm observation, argument, or good question about this week. Money, business, films, cars, society, Venezuela, music, philosophy, and other interests can each carry an issue. UNIO is a project Cae is building and can be the subject when there is something specific to say about it. Keep its resources below the writing and reader sections on the homepage. Keep the internal list of subjects out of the public navigation and homepage.
+UNIO is Cae Schlick’s bilingual personal blog at unio.today. Cae is the author and the reason to return. Follow what he has a firm observation, argument, or good question about this week. Money, business, films, cars, society, Venezuela, music, philosophy, and other interests can each carry an issue. UNIO is a project Cae is building and can be the subject when there is something specific to say about it. Keep the project resources section hidden on both homepages. Keep the internal list of subjects out of the public navigation and homepage.
 
 For the next issue, choose a public subject outside the UNIO project to establish the broader direction.
 
