@@ -34,7 +34,7 @@ async function resend(path, body, idempotencyKey) {
 
 export default async function handler(req, res) {
   res.setHeader('Cache-Control', 'no-store');
-  res.setHeader('Referrer-Policy', 'no-referrer');
+  res.setHeader('Referrer-Policy', 'same-origin');
   res.setHeader('X-Robots-Tag', 'noindex, nofollow');
   const lang = req.query.lang === 'es' ? 'es' : 'en';
   const t = copy[lang];
@@ -58,7 +58,9 @@ export default async function handler(req, res) {
     res.setHeader('Allow', 'GET, POST');
     return res.status(405).end();
   }
-  if (req.headers.origin !== origin) return res.status(403).end();
+  if (req.headers.origin !== origin) {
+    return page(403, '<p>' + t.error + '</p><p><a href="' + action + '">' + t.join + '</a></p>');
+  }
   const body = typeof req.body === 'string' ? Object.fromEntries(new URLSearchParams(req.body)) : req.body || {};
   try {
     if (body.token !== undefined) {
