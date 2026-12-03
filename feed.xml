@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>UNIO</title>
+    <link>https://unio.today/</link>
+    <description>New articles from Cae Schlick’s UNIO Journal.</description>
+    <language>en</language>
+    <atom:link href="https://unio.today/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>What I owe you as a reader</title>
+      <link>https://unio.today/journal/what-i-owe-you-as-a-reader</link>
+      <guid>https://unio.today/journal/what-i-owe-you-as-a-reader</guid>
+      <description>You give me a few minutes of your day. What should you get back?</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>You Keep the Economy Moving. Where Does Your Share Go?</title>
+      <link>https://unio.today/journal/you-keep-the-economy-moving</link>
+      <guid>https://unio.today/journal/you-keep-the-economy-moving</guid>
+      <description>Everyday spending keeps businesses alive. A reflection on where the money goes, what profit really means, and why participation deserves a place in the conversation.</description>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>I Don&apos;t Hate Profit. I Hate What We&apos;ve Allowed It to Become.</title>
+      <link>https://unio.today/journal/i-dont-hate-profit</link>
+      <guid>https://unio.today/journal/i-dont-hate-profit</guid>
+      <description>A founder&apos;s reflection on profit, extraction, and a different way to build a business.</description>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>

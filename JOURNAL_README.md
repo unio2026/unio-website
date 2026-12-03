@@ -41,3 +41,11 @@ derive both editions from the same article art, with a crop suitable for the
 feed and localized captions and alt text. Publish only after both articles are
 confirmed live. Check both the scheduled and published queues for the slug
 before posting. Use the existing twice-weekly automation and existing account routes.
+
+## Free new-post emails
+
+When publishing an issue, run `node scripts/update-journal-feeds.mjs` after updating the sitemap and commit both generated feeds with the article pages. Feeds use the public article metadata and original publication date so edits to an existing article keep the same item ID.
+
+Connect the English (`https://unio.today/feed.xml`) and Spanish (`https://unio.today/es/feed.xml`) feeds to their respective mailing lists. Configure the email service to send a short notice with an article link for each new item, require signup confirmation, and include an unsubscribe link. Start each automation with new items only. Before enabling the signup links, confirm delivery and unsubscribe on each list using addresses you control, and update the privacy notices to identify the provider and how it handles subscriber data.
+
+Set `UNIO_NEWSLETTER_SIGNUP_EN` and `UNIO_NEWSLETTER_SIGNUP_ES` in production to the corresponding hosted HTTPS signup pages and redeploy. The Journal shows a pending message for any language without an active signup URL.

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>UNIO</title>
+    <link>https://unio.today/es</link>
+    <description>Nuevos artículos del blog UNIO de Cae Schlick.</description>
+    <language>es</language>
+    <atom:link href="https://unio.today/es/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Lo que te debo como lector</title>
+      <link>https://unio.today/es/journal/what-i-owe-you-as-a-reader</link>
+      <guid>https://unio.today/es/journal/what-i-owe-you-as-a-reader</guid>
+      <description>Me das unos minutos de tu día. ¿Qué debería darte a cambio?</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Tú mantienes la economía en movimiento. ¿Qué parte te toca?</title>
+      <link>https://unio.today/es/journal/you-keep-the-economy-moving</link>
+      <guid>https://unio.today/es/journal/you-keep-the-economy-moving</guid>
+      <description>Nuestros gastos cotidianos mantienen vivos a los negocios. Una reflexión sobre adónde va el dinero, qué significan las ganancias y por qué importa participar.</description>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>No odio las ganancias. Cuestiono lo que hemos permitido que sean.</title>
+      <link>https://unio.today/es/journal/i-dont-hate-profit</link>
+      <guid>https://unio.today/es/journal/i-dont-hate-profit</guid>
+      <description>Una reflexión del fundador de UNIO sobre las ganancias, el valor y la responsabilidad.</description>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>

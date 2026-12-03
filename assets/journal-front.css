@@ -212,3 +212,11 @@
   .playlist-copy p { font-size: .9rem; }
   .playlist-arrow { right: 8px; bottom: 10px; width: 24px; height: 24px; }
 }
+
+.free-updates {
+  border-bottom: 1px solid rgba(34, 29, 25, .2);
+  margin-bottom: 1.4rem;
+  padding-bottom: 1.4rem;
+}
+.support h3 { margin: 1rem 0 .4rem; }
+.free-updates p:last-child { margin-bottom: 0; }

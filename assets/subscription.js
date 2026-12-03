@@ -1,17 +1,24 @@
-const link = document.querySelector('[data-subscription-checkout]');
-const status = document.querySelector('[data-subscription-status]');
+function showLink(linkSelector, statusSelector, url) {
+  if (!url) return;
+  const link = document.querySelector(linkSelector);
+  const status = document.querySelector(statusSelector);
+  if (!link || !status) return;
 
-async function showCheckout() {
-  const response = await fetch('/api/subscription');
-  if (!response.ok) return;
-  const { checkout } = await response.json();
-  if (!checkout) return;
-
-  link.href = checkout;
+  link.href = url;
   link.hidden = false;
   status.hidden = true;
 }
 
-showCheckout().catch(() => {
-  // Keep the checkout availability message visible when the request fails.
+async function showSubscriptionOptions() {
+  const response = await fetch('/api/subscription');
+  if (!response.ok) return;
+
+  const { checkout, newsletter } = await response.json();
+  const language = document.documentElement.lang.startsWith('es') ? 'es' : 'en';
+  showLink('[data-subscription-checkout]', '[data-subscription-status]', checkout);
+  showLink('[data-newsletter-signup]', '[data-newsletter-status]', newsletter?.[language]);
+}
+
+showSubscriptionOptions().catch(() => {
+  // Keep the availability messages visible when the request fails.
 });
