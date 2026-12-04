@@ -109,6 +109,14 @@
     {
       "source": "/es/journal/how-much-profit-should-unio-keep",
       "destination": "/es/journal/how-much-profit-should-unio-keep.html"
+    },
+    {
+      "source": "/unio",
+      "destination": "/unio.html"
+    },
+    {
+      "source": "/unio-es",
+      "destination": "/unio-es.html"
     }
   ],
   "redirects": [
