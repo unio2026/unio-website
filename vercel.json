@@ -101,6 +101,14 @@
     {
       "source": "/es/journal/what-i-owe-you-as-a-reader",
       "destination": "/es/journal/what-i-owe-you-as-a-reader.html"
+    },
+    {
+      "source": "/journal/how-much-profit-should-unio-keep",
+      "destination": "/journal/how-much-profit-should-unio-keep.html"
+    },
+    {
+      "source": "/es/journal/how-much-profit-should-unio-keep",
+      "destination": "/es/journal/how-much-profit-should-unio-keep.html"
     }
   ],
   "redirects": [
