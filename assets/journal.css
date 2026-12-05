@@ -55,3 +55,13 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outli
   object-fit: cover;
   object-position: center 19%;
 }
+
+.footer-socials { display: flex; flex-wrap: wrap; gap: 8px 24px; flex-basis: 100%; }
+.footer-social-group { display: inline-flex; align-items: center; gap: 8px; }
+.footer-social-group > span { margin-right: 2px; }
+.footer-social-link { display: inline-grid; place-items: center; width: 44px; height: 44px; border: 1px solid #666; border-radius: 50%; background: #171717; color: #fff; }
+.footer-social-link:hover { background: #fff; color: #171717; }
+.footer-social-link svg { width: 20px; height: 20px; }
+.footer .footer-socials { margin-top: 12px; }
+.footer .footer-social-link { color: #fff; }
+.footer .footer-social-link:hover { color: #171717; }
