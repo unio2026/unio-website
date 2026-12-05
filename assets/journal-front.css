@@ -203,6 +203,24 @@
   border: 1px solid var(--rule);
   border-radius: 50%;
 }
+.playlist-arrow::before,
+.playlist-arrow::after {
+  content: "";
+  grid-area: 1 / 1;
+}
+.playlist-arrow::before {
+  width: 10px;
+  height: 0;
+  border-top: 1.5px solid currentColor;
+  transform: rotate(-45deg);
+}
+.playlist-arrow::after {
+  width: 5px;
+  height: 5px;
+  border-top: 1.5px solid currentColor;
+  border-right: 1.5px solid currentColor;
+  transform: translate(2px, -2px);
+}
 .playlist-link:hover h3, .playlist-link:focus-visible h3 { text-decoration: underline; text-underline-offset: .15em; }
 @media (max-width: 640px) {
   .playlist-grid { grid-template-columns: 1fr; }
