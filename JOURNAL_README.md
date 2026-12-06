@@ -22,6 +22,8 @@ Write as Cae talking to one reader across a table. Use plain English and natural
 
 To enable checkout, configure `UNIO_SUBSCRIPTION_PAYMENT_LINK` in the production Vercel project with the live Stripe Payment Link for the UNIO Journal’s £5 GBP monthly recurring price, then redeploy. Confirm the price, billing interval, cancellation arrangements, and merchant on the hosted checkout before enabling it.
 
+Use the localized general contact links `/api/contact?lang=en` and `/api/contact?lang=es` for reader replies. The form uses `RESEND_API_KEY` to deliver to the general UNIO inbox. Subscriber contact is enabled only when production also has `UNIO_SUBSCRIBER_CONTACT_EMAIL`, `UNIO_STRIPE_CONTACT_PRICE` (the live £5 monthly price ID), and `UNIO_STRIPE_CONTACT_KEY` (a live restricted key with read access to Customers and Subscriptions).
+
 ## Issue layout and cover artwork
 
 Use the two versions of `what-i-owe-you-as-a-reader.html` as the article template.
