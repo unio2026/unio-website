@@ -103,8 +103,16 @@
       "destination": "/es/journal/what-i-owe-you-as-a-reader.html"
     },
     {
+      "source": "/journal/put-your-money-to-work-literally",
+      "destination": "/journal/put-your-money-to-work-literally.html"
+    },
+    {
       "source": "/journal/how-much-profit-should-unio-keep",
       "destination": "/journal/how-much-profit-should-unio-keep.html"
+    },
+    {
+      "source": "/es/journal/put-your-money-to-work-literally",
+      "destination": "/es/journal/put-your-money-to-work-literally.html"
     },
     {
       "source": "/es/journal/how-much-profit-should-unio-keep",
@@ -142,3 +150,4 @@
     }
   ]
 }
+
