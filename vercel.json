@@ -125,6 +125,14 @@
     {
       "source": "/unio-es",
       "destination": "/unio-es.html"
+    },
+    {
+      "source": "/journal/go-ahead-be-selfish",
+      "destination": "/journal/go-ahead-be-selfish.html"
+    },
+    {
+      "source": "/es/journal/go-ahead-be-selfish",
+      "destination": "/es/journal/go-ahead-be-selfish.html"
     }
   ],
   "redirects": [
@@ -150,4 +158,3 @@
     }
   ]
 }
-
