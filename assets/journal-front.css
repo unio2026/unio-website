@@ -244,3 +244,11 @@
   margin-top: 1.4rem;
   padding-top: .4rem;
 }
+
+/* Journal archive */
+.recent-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.archive-more { margin-top: 26px; padding-top: 18px; border-top: 1px solid var(--rule); }
+.archive-heading { padding-top: clamp(28px, 5vw, 66px); }
+.archive-heading p { color: var(--muted); max-width: 44rem; line-height: 1.5; margin: 14px 0 0; }
+.archive-page { padding-top: 24px; }
+@media (max-width: 495px) { .recent-list { grid-template-columns: 1fr; } }

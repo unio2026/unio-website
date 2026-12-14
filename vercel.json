@@ -141,6 +141,14 @@
     {
       "source": "/es/journal/some-passions-begin-before-we-know-why",
       "destination": "/es/journal/some-passions-begin-before-we-know-why.html"
+    },
+    {
+      "source": "/archive",
+      "destination": "/archive.html"
+    },
+    {
+      "source": "/es/archive",
+      "destination": "/es/archive.html"
     }
   ],
   "redirects": [
