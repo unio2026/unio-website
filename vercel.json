@@ -133,6 +133,14 @@
     {
       "source": "/es/journal/go-ahead-be-selfish",
       "destination": "/es/journal/go-ahead-be-selfish.html"
+    },
+    {
+      "source": "/journal/some-passions-begin-before-we-know-why",
+      "destination": "/journal/some-passions-begin-before-we-know-why.html"
+    },
+    {
+      "source": "/es/journal/some-passions-begin-before-we-know-why",
+      "destination": "/es/journal/some-passions-begin-before-we-know-why.html"
     }
   ],
   "redirects": [
