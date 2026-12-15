@@ -14,6 +14,10 @@ const editions = [
 ];
 
 for (const { lang, home, folder, description } of editions) {
+  // Preserve the original publication timestamp for articles already in the feed.
+  const existingFeed = readFileSync(new URL(folder + 'feed.xml', root), 'utf8');
+  const publishedAt = new Map([...existingFeed.matchAll(/<item>\s*?[\s\S]*?<guid>([^<]+)<\/guid>[\s\S]*?<pubDate>([^<]+)<\/pubDate>[\s\S]*?<\/item>/g)]
+    .map(([, guid, pubDate]) => [guid, pubDate]));
   const entries = paths.filter(path => path.startsWith('/' + folder + 'journal/')).map(path => {
     const html = readFileSync(new URL(path.slice(1) + '.html', root), 'utf8');
     const metadata = [...html.matchAll(/<script\b[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/g)]
@@ -32,7 +36,7 @@ for (const { lang, home, folder, description } of editions) {
       <link>${origin}${path}</link>
       <guid>${origin}${path}</guid>
       <description>${escapeXml(summary)}</description>
-      <pubDate>${date.toUTCString()}</pubDate>
+      <pubDate>${publishedAt.get(origin + path) ?? date.toUTCString()}</pubDate>
     </item>`);
 
   writeFileSync(new URL(folder + 'feed.xml', root), `<?xml version="1.0" encoding="UTF-8"?>
