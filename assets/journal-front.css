@@ -53,8 +53,17 @@
   width: 100%;
   height: auto;
   aspect-ratio: 1;
-  object-fit: cover;
-  object-position: center 31%;
+  overflow: hidden;
+  position: relative;
+}
+.conversation-portrait img {
+  position: absolute;
+  top: 0;
+  left: -3%;
+  display: block;
+  width: 168%;
+  max-width: none;
+  height: auto;
 }
 .front .conversation .section-title {
   font-size: clamp(2rem, 5vw, 4rem);
