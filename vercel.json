@@ -157,6 +157,14 @@
     {
       "source": "/es/journal/consumer-power-the-economic-force-behind-unio",
       "destination": "/es/journal/consumer-power-the-economic-force-behind-unio.html"
+    },
+    {
+      "source": "/journal/nothing-to-hide",
+      "destination": "/journal/nothing-to-hide.html"
+    },
+    {
+      "source": "/es/journal/nothing-to-hide",
+      "destination": "/es/journal/nothing-to-hide.html"
     }
   ],
   "redirects": [
