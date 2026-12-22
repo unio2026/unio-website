@@ -165,6 +165,14 @@
     {
       "source": "/es/journal/nothing-to-hide",
       "destination": "/es/journal/nothing-to-hide.html"
+    },
+    {
+      "source": "/journal/when-did-convenience-become-a-subscription",
+      "destination": "/journal/when-did-convenience-become-a-subscription.html"
+    },
+    {
+      "source": "/es/journal/when-did-convenience-become-a-subscription",
+      "destination": "/es/journal/when-did-convenience-become-a-subscription.html"
     }
   ],
   "redirects": [
