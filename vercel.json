@@ -173,6 +173,14 @@
     {
       "source": "/es/journal/when-did-convenience-become-a-subscription",
       "destination": "/es/journal/when-did-convenience-become-a-subscription.html"
+    },
+    {
+      "source": "/journal/when-did-we-stop-being-bored",
+      "destination": "/journal/when-did-we-stop-being-bored.html"
+    },
+    {
+      "source": "/es/journal/when-did-we-stop-being-bored",
+      "destination": "/es/journal/when-did-we-stop-being-bored.html"
     }
   ],
   "redirects": [
