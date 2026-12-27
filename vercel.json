@@ -181,6 +181,14 @@
     {
       "source": "/es/journal/when-did-we-stop-being-bored",
       "destination": "/es/journal/when-did-we-stop-being-bored.html"
+    },
+    {
+      "source": "/journal/the-king-i-aspire-to-be",
+      "destination": "/journal/the-king-i-aspire-to-be.html"
+    },
+    {
+      "source": "/es/journal/the-king-i-aspire-to-be",
+      "destination": "/es/journal/the-king-i-aspire-to-be.html"
     }
   ],
   "redirects": [
