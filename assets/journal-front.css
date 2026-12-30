@@ -261,3 +261,14 @@
 .archive-heading p { color: var(--muted); max-width: 44rem; line-height: 1.5; margin: 14px 0 0; }
 .archive-page { padding-top: 24px; }
 @media (max-width: 495px) { .recent-list { grid-template-columns: 1fr; } }
+
+/* Reader-first publication */
+[hidden] { display: none !important; }
+.newsletter-priority { display: flex; align-items: center; justify-content: space-between; gap: 1rem 2rem; margin: 24px 0 0; padding: clamp(18px, 3vw, 30px); flex-wrap: wrap; }
+.newsletter-priority .section-title { font-size: clamp(1.5rem, 3vw, 2.25rem); margin-bottom: .4rem; }
+.newsletter-priority p { margin: 0; }
+.newsletter-priority .checkout { text-decoration: none; font-weight: 600; }
+.optional-support { border-top: 1px solid var(--rule); margin: 0 0 28px; padding: 16px 0; color: var(--muted); font-size: .88rem; }
+.optional-support summary { cursor: pointer; width: fit-content; }
+.optional-support p { max-width: 60ch; line-height: 1.5; }
+.newsletter-priority > span { position: absolute; }

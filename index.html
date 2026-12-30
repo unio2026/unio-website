@@ -27,11 +27,10 @@
   <a class="logo" href="/">UNIO</a>
   <a class="front-language" href="/es" hreflang="es" lang="es" data-journal-language>Español</a>
   <nav class="links" aria-label="Main navigation">
-    <a href="/unio">UNIO</a>
+    <a href="/" aria-current="page">Journal</a>
     <a href="/archive">Archive</a>
-    <a href="/tools">Tools</a>
-    <!-- Temporarily hidden: <a href="#playlists">Playlists</a> -->
-    <a href="#write">Write to me</a>
+
+    <a href="#write">About me</a>
     <a href="#subscribe">Subscribe</a>
   </nav>
 </header>
@@ -49,6 +48,12 @@
     </div>
     <img class="front-cover" src="/assets/covers/are-the-great-powers-dividing-the-world-again-960.webp" srcset="/assets/covers/are-the-great-powers-dividing-the-world-again-480.webp 480w, /assets/covers/are-the-great-powers-dividing-the-world-again-960.webp 960w" sizes="(max-width: 740px) 90vw, 640px" width="960" height="640" alt="A worn globe on a wooden windowsill, with lights on in the apartments across the street." fetchpriority="high" decoding="async">
   </article>
+  <section class="support newsletter-priority" id="subscribe" aria-labelledby="subscribe-title">
+    <span id="register"></span>
+    <div><h2 class="section-title" id="subscribe-title">Stay in the conversation</h2>
+    <p>Get new articles in your inbox, free. Unsubscribe whenever you like.</p></div>
+    <a class="checkout" href="/api/newsletter?lang=en">Subscribe free</a>
+  </section>
   <section class="archive" id="archive" aria-labelledby="archive-title">
     <h2 class="section-title" id="archive-title">Recent writing</h2>
     <div class="entry-list recent-list">
@@ -73,7 +78,7 @@
     </div>
     <div class="archive-more"><a class="read" href="/archive">Explore the archive</a></div>
   </section>
-  <section class="resources" aria-labelledby="tools-title">
+  <section class="resources" aria-labelledby="tools-title" hidden>
     <h2 class="section-title" id="tools-title">Tools & Experiences</h2>
     <p>Free calculators and a daily question to explore ideas from the journal.</p>
     <a class="read" href="/tools">Explore the tools</a>
@@ -109,30 +114,18 @@
     <div class="conversation-portrait"><img src="/assets/cae-waterfront.jpg" width="903" height="1204" alt="Cae Schlick" loading="lazy" decoding="async"></div>
     <div class="conversation-copy">
       <h2 class="section-title" id="reader-title">I’m Cae</h2>
-      <p>Where did I lose you?  Did I get it wrong? I’d like to hear from you either way.</p>
+      <p>I write about the things that interest me and the questions I keep coming back to. Did I get something wrong? Do you see it differently? I’d like to hear from you.</p>
       <a class="conversation-contact" href="/api/contact?lang=en">Send a message</a>
     </div>
   </section>
 
-  <section class="support" id="subscribe" aria-labelledby="subscribe-title">
-    <span id="register"></span>
-    <h2 class="section-title" id="subscribe-title">Subscribe to UNIO</h2>
-    <div class="free-updates">
-      <h3>Free email updates</h3>
-      <p>I’ll send you a short email with a link whenever I publish something new.</p>
-      <a class="checkout" data-newsletter-signup hidden>Get free email updates</a>
-      <p class="fine-print" data-newsletter-status>Email signup is coming soon.</p>
-    </div>
-    <h3>Be part of UNIO</h3>
-    <p>For £5 a month, you can become a recognised UNIO participant, connect with me directly, get a closer look at what I’m working on and be part of the conversation.</p>
-    <a class="checkout" data-subscription-checkout hidden>Become a subscriber — £5/month</a>
+  <details class="optional-support" id="support">
+    <summary>Support the journal (optional)</summary>
+    <p>If you enjoy my writing and want to support the journal, you can give £5 a month or make a one-off contribution. Public articles and email updates are free.</p>
+    <a class="read" data-subscription-checkout hidden>Monthly support — £5</a>
     <p class="fine-print" data-subscription-status>Online checkout is currently unavailable.</p>
-    <div class="one-off-support">
-      <h3>Make a one-off contribution</h3>
-      <p>If you’d like to help keep this thing going, you can choose an amount and give once.</p>
-      <a class="checkout" href="https://buy.stripe.com/8x2dRa4HldhX0gG2HSbwk01">Choose an amount</a>
-    </div>
-  </section>
+    <p><a class="read" href="https://buy.stripe.com/8x2dRa4HldhX0gG2HSbwk01">Make a one-off contribution</a></p>
+  </details>
   <section class="resources" id="project" aria-labelledby="project-title" hidden>
     <h2 class="section-title" id="project-title">The UNIO project</h2>
     <ul>

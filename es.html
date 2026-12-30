@@ -27,11 +27,10 @@
   <a class="logo" href="/es">UNIO</a>
   <a class="front-language" href="/" hreflang="en" lang="en" data-journal-language>English</a>
   <nav class="links" aria-label="Navegación principal">
-    <a href="/unio-es">UNIO</a>
+    <a href="/es" aria-current="page">Diario</a>
     <a href="/es/archive">Archivo</a>
-    <a href="/es/herramientas">Herramientas</a>
-    <!-- Temporarily hidden: <a href="#playlists">Listas de reproducción</a> -->
-    <a href="#write">Escríbeme</a>
+
+    <a href="#write">Sobre mí</a>
     <a href="#suscribete">Suscríbete</a>
   </nav>
 </header>
@@ -49,6 +48,12 @@
     </div>
     <img class="front-cover" src="/assets/covers/are-the-great-powers-dividing-the-world-again-960.webp" srcset="/assets/covers/are-the-great-powers-dividing-the-world-again-480.webp 480w, /assets/covers/are-the-great-powers-dividing-the-world-again-960.webp 960w" sizes="(max-width: 740px) 90vw, 640px" width="960" height="640" alt="Un globo terráqueo gastado en una repisa de madera, con las ventanas de los apartamentos de enfrente iluminadas." fetchpriority="high" decoding="async">
   </article>
+  <section class="support newsletter-priority" id="suscribete" aria-labelledby="subscribe-title">
+    <span id="subscribe"></span><span id="register"></span>
+    <div><h2 class="section-title" id="subscribe-title">Sigamos en contacto</h2>
+    <p>Recibe los nuevos artículos en tu correo, gratis. Puedes cancelar cuando quieras.</p></div>
+    <a class="checkout" href="/api/newsletter?lang=es">Suscríbete gratis</a>
+  </section>
   <section class="archive" id="archive" aria-labelledby="archive-title">
     <h2 class="section-title" id="archive-title">Publicaciones recientes</h2>
     <div class="entry-list recent-list">
@@ -73,7 +78,7 @@
     </div>
     <div class="archive-more"><a class="read" href="/es/archive">Ver el archivo</a></div>
   </section>
-  <section class="resources" aria-labelledby="tools-title">
+  <section class="resources" aria-labelledby="tools-title" hidden>
     <h2 class="section-title" id="tools-title">Herramientas y experiencias</h2>
     <p>Calculadoras gratuitas y una pregunta diaria para explorar ideas del diario.</p>
     <a class="read" href="/es/herramientas">Explorar las herramientas</a>
@@ -109,30 +114,18 @@
     <div class="conversation-portrait"><img src="/assets/cae-waterfront.jpg" width="903" height="1204" alt="Cae Schlick" loading="lazy" decoding="async"></div>
     <div class="conversation-copy">
       <h2 class="section-title" id="reader-title">Soy Cae</h2>
-      <p>¿En qué parte dejé de explicarme bien? ¿Me equivoqué? En cualquier caso, me gustaría leerte.</p>
+      <p>Escribo sobre las cosas que me interesan y las preguntas que me cuesta dejar de hacerme. ¿Me equivoqué? ¿Lo ves de otra manera? Me gustaría leerte.</p>
       <a class="conversation-contact" href="/api/contact?lang=es">Envía un mensaje</a>
     </div>
   </section>
 
-  <section class="support" id="suscribete" aria-labelledby="subscribe-title">
-    <span id="register"></span>
-    <h2 class="section-title" id="subscribe-title">Suscríbete a UNIO</h2>
-    <div class="free-updates">
-      <h3>Avisos gratis por correo</h3>
-      <p>Te mandaré un correo breve con el enlace cada vez que publique algo nuevo.</p>
-      <a class="checkout" data-newsletter-signup hidden>Recibe avisos gratis</a>
-      <p class="fine-print" data-newsletter-status>Pronto podrás apuntarte por correo.</p>
-    </div>
-    <h3>Sé parte de UNIO</h3>
-    <p>Por £5 al mes, puedes convertirte en un participante reconocido de UNIO, conectar conmigo directamente, conocer más de cerca lo que estoy creando y formar parte de la conversación.</p>
-    <a class="checkout" data-subscription-checkout hidden>Suscríbete por £5 al mes</a>
+  <details class="optional-support" id="support">
+    <summary>Apoyar el diario (opcional)</summary>
+    <p>Si disfrutas de lo que escribo y quieres apoyar el diario, puedes hacerlo con £5 al mes o un aporte único. Los artículos públicos y los avisos por correo son gratuitos.</p>
+    <a class="read" data-subscription-checkout hidden>Apoyo mensual — £5</a>
     <p class="fine-print" data-subscription-status>El pago en línea no está disponible en este momento.</p>
-    <div class="one-off-support">
-      <h3>Haz un aporte único</h3>
-      <p>Si quieres ayudarme a que esto siga adelante, puedes elegir el monto y hacer un aporte por única vez.</p>
-      <a class="checkout" href="https://buy.stripe.com/8x2dRa4HldhX0gG2HSbwk01">Elige un monto</a>
-    </div>
-  </section>
+    <p><a class="read" href="https://buy.stripe.com/8x2dRa4HldhX0gG2HSbwk01">Haz un aporte único</a></p>
+  </details>
   <section class="resources" id="project" aria-labelledby="project-title" hidden>
     <h2 class="section-title" id="project-title">El proyecto UNIO</h2>
     <ul>

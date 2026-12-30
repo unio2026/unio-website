@@ -1,10 +1,10 @@
 # UNIO · Cae Schlick’s personal blog
 
-> UNIO is the bilingual personal blog of Cae Schlick at unio.today. Cae writes about money, business, films, cars, society, Venezuela, and whatever else he has something to say about. UNIO, his Liverpool-based business initiative in development, is one subject within the blog.
+> UNIO is the bilingual personal blog of Cae Schlick at unio.today. Cae writes about money, business, films, cars, society, Venezuela, and whatever else he has something to say about.
 
 - [Cae’s blog in English](https://unio.today/)
 - [El blog de Cae en español](https://unio.today/es)
-- [Support the blog](https://unio.today/#subscribe): Optional £5 monthly subscription.
+- [Free email updates](https://unio.today/#subscribe) · [Avisos gratis](https://unio.today/es#suscribete)
 - [Privacy notice](https://unio.today/privacy.html)
 
 ## Journal articles
@@ -16,41 +16,5 @@
 - [The King I Aspire to Be](https://unio.today/journal/the-king-i-aspire-to-be) · [Español](https://unio.today/es/journal/the-king-i-aspire-to-be)
 - [When Did We Stop Being Bored?](https://unio.today/journal/when-did-we-stop-being-bored) · [Español](https://unio.today/es/journal/when-did-we-stop-being-bored)
 - [When Did Convenience Become a Subscription?](https://unio.today/journal/when-did-convenience-become-a-subscription) · [Español](https://unio.today/es/journal/when-did-convenience-become-a-subscription)
-- [Nothing to Hide.](https://unio.today/journal/nothing-to-hide) · [Español](https://unio.today/es/journal/nothing-to-hide)
-- [Consumer Power: The Economic Force Behind UNIO](https://unio.today/journal/consumer-power-the-economic-force-behind-unio) · [Español](https://unio.today/es/journal/consumer-power-the-economic-force-behind-unio)
 - [Some Passions Begin Before We Know Why](https://unio.today/journal/some-passions-begin-before-we-know-why) · [Español](https://unio.today/es/journal/some-passions-begin-before-we-know-why)
-- [Go Ahead, Be Selfish.](https://unio.today/journal/go-ahead-be-selfish) · [Español](https://unio.today/es/journal/go-ahead-be-selfish)
-- [Put Your Money to Work. Literally.](https://unio.today/journal/put-your-money-to-work-literally) · [Español](https://unio.today/es/journal/put-your-money-to-work-literally)
-- [What if we shared what was left?](https://unio.today/journal/how-much-profit-should-unio-keep) · [Español](https://unio.today/es/journal/how-much-profit-should-unio-keep)
 - [What I owe you as a reader](https://unio.today/journal/what-i-owe-you-as-a-reader) · [Español](https://unio.today/es/journal/what-i-owe-you-as-a-reader)
-- [You Keep the Economy Moving. Where Does Your Share Go?](https://unio.today/journal/you-keep-the-economy-moving) · [Español](https://unio.today/es/journal/you-keep-the-economy-moving)
-- [I Don't Hate Profit. I Hate What We've Allowed It to Become.](https://unio.today/journal/i-dont-hate-profit) · [Español](https://unio.today/es/journal/i-dont-hate-profit)
-
-## The UNIO project
-
-- [What is UNIO?](https://unio.today/about.html): Clear explanation of the purpose, proposed model, non-extraction principle and development stage.
-- [How UNIO Works](https://unio.today/how-it-works.html): Explanation of the proposed revenue cycle, proposed surplus allocation for expansion, capital participants and workers and illustrative calculation.
-- [UNIO FAQ](https://unio.today/faq.html): Answers to common questions, including membership, guarantees, governance and development stage.
-- [Founder's personal message](https://unio.today/message.html): Founder motivation and the reason for starting in Liverpool.
-- [Midnight Cruise](https://unio.today/late-night-driving.html): Music selection reflecting UNIO's atmosphere.
-
-## Explore the wider subjects
-
-- [Customer profit sharing](https://unio.today/customer-profit-sharing.html): How customers might share in the success of businesses they support.
-- [Employee profit sharing](https://unio.today/employee-profit-sharing.html): How wages and workforce profit participation differ.
-- [Alternative business models](https://unio.today/alternative-business-models.html): Context for stakeholder models and UNIO's proposed approach.
-
-## Core ideas
-
-- People should benefit from the value they help create.
-- Customers and workers both contribute to business success.
-- UNIO aims to reinvest in services and distribute qualifying profits among participants, rather than extract profits solely for ownership.
-- Proposed allocations are subject to development; consult the current public project pages for details.
-- Wages are separate from any proposed workforce profit share.
-- The system is intended to operate commercially, without requiring boycotts or allegiance to a political ideology.
-
-## Important qualifications
-
-UNIO is still being developed. No membership, financial return, profit distribution, or service availability should be inferred from these proposals. The Journal subscription does not create a right to profit sharing. Details may evolve as legal, financial and operational arrangements are established.
-
-For the latest authoritative information, consult the public pages above.

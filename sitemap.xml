@@ -1,45 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://unio.today/</loc><lastmod>2026-12-30</lastmod><priority>1.0</priority></url>
-  <url><loc>https://unio.today/about.html</loc><priority>0.9</priority></url>
-  <url><loc>https://unio.today/how-it-works.html</loc><priority>0.9</priority></url>
-  <url><loc>https://unio.today/faq.html</loc><priority>0.8</priority></url>
-  <url><loc>https://unio.today/message.html</loc><priority>0.8</priority></url>
   <url><loc>https://unio.today/privacy.html</loc><priority>0.2</priority></url>
-  <url><loc>https://unio.today/customer-profit-sharing.html</loc><priority>0.8</priority></url>
-  <url><loc>https://unio.today/employee-profit-sharing.html</loc><priority>0.8</priority></url>
-  <url><loc>https://unio.today/alternative-business-models.html</loc><priority>0.8</priority></url>
-  <url><loc>https://unio.today/explore.html</loc><priority>0.9</priority></url>
   <url><loc>https://unio.today/es</loc><lastmod>2026-12-30</lastmod><priority>0.9</priority></url>
   <url><loc>https://unio.today/privacidad.html</loc><priority>0.2</priority></url>
-  <url><loc>https://unio.today/journal/i-dont-hate-profit</loc><priority>0.8</priority></url>
-  <url><loc>https://unio.today/es/journal/i-dont-hate-profit</loc><priority>0.8</priority></url>
-  <url><loc>https://unio.today/journal/you-keep-the-economy-moving</loc><priority>0.8</priority></url>
-  <url><loc>https://unio.today/es/journal/you-keep-the-economy-moving</loc><priority>0.8</priority></url>
   <url><loc>https://unio.today/journal/what-i-owe-you-as-a-reader</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://unio.today/es/journal/what-i-owe-you-as-a-reader</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://unio.today/es/about.html</loc></url>
-  <url><loc>https://unio.today/es/how-it-works.html</loc></url>
-  <url><loc>https://unio.today/es/message.html</loc></url>
-  <url><loc>https://unio.today/es/faq.html</loc></url>
-  <url><loc>https://unio.today/es/customer-profit-sharing.html</loc></url>
-  <url><loc>https://unio.today/es/employee-profit-sharing.html</loc></url>
-  <url><loc>https://unio.today/es/alternative-business-models.html</loc></url>
-  <url><loc>https://unio.today/es/explore.html</loc></url>
-  <url><loc>https://unio.today/journal/how-much-profit-should-unio-keep</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://unio.today/es/journal/how-much-profit-should-unio-keep</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://unio.today/journal/put-your-money-to-work-literally</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://unio.today/es/journal/put-your-money-to-work-literally</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://unio.today/journal/go-ahead-be-selfish</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://unio.today/es/journal/go-ahead-be-selfish</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://unio.today/journal/some-passions-begin-before-we-know-why</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://unio.today/es/journal/some-passions-begin-before-we-know-why</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://unio.today/archive</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://unio.today/es/archive</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://unio.today/journal/consumer-power-the-economic-force-behind-unio</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://unio.today/es/journal/consumer-power-the-economic-force-behind-unio</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://unio.today/journal/nothing-to-hide</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://unio.today/es/journal/nothing-to-hide</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://unio.today/journal/when-did-convenience-become-a-subscription</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://unio.today/es/journal/when-did-convenience-become-a-subscription</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://unio.today/journal/when-did-we-stop-being-bored</loc><lastmod>2026-12-25</lastmod></url>
@@ -48,19 +18,4 @@
   <url><loc>https://unio.today/es/journal/the-king-i-aspire-to-be</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://unio.today/journal/are-the-great-powers-dividing-the-world-again</loc><lastmod>2026-12-30</lastmod></url>
   <url><loc>https://unio.today/es/journal/vuelven-las-grandes-potencias-a-repartirse-el-mundo</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://unio.today/tools</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
-  <url><loc>https://unio.today/es/herramientas</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
-  <url><loc>https://unio.today/tools/ownership-calculator</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
-  <url><loc>https://unio.today/es/herramientas/calculadora-de-propiedad</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
-  <url><loc>https://unio.today/tools/consumer-power</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
-  <url><loc>https://unio.today/es/herramientas/poder-del-consumidor</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
-  <url><loc>https://unio.today/tools/unio-simulator</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
-  <url><loc>https://unio.today/es/herramientas/simulador-unio</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
-  <url><loc>https://unio.today/tools/work-time-calculator</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
-  <url><loc>https://unio.today/es/herramientas/calculadora-de-tiempo-de-trabajo</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
-  <url><loc>https://unio.today/tools/daily-question</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
-  <url><loc>https://unio.today/es/herramientas/pregunta-del-dia</loc><lastmod>2026-12-30</lastmod><priority>0.8</priority></url>
 </urlset>
-
-
-
