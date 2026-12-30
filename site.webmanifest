@@ -1,6 +1,6 @@
 {
-  "name": "UNIO",
-  "short_name": "UNIO",
+  "name": "UNIO Today",
+  "short_name": "UNIO Today",
   "start_url": "/",
   "display": "browser",
   "background_color": "#101010",

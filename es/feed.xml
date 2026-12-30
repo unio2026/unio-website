@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>UNIO</title>
+    <title>UNIO Today</title>
     <link>https://unio.today/es</link>
-    <description>Nuevos artículos del blog UNIO de Cae Schlick.</description>
+    <description>Nuevos artículos del blog UNIO Today de Cae Schlick.</description>
     <language>es</language>
     <atom:link href="https://unio.today/es/feed.xml" rel="self" type="application/rss+xml"/>
     <item>

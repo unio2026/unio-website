@@ -5,24 +5,24 @@ const inbox = 'hello@unio.today';
 const emailPattern = /^[A-Za-z0-9.!#$%&'*+/=?^_{|}~-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$/;
 const copy = {
   en: {
-    title: 'Send a message', intro: 'Use this form for questions, feedback or anything you’d like to share with UNIO.',
+    title: 'Send a message', intro: 'Use this form for questions, feedback or anything you’d like to share with UNIO Today.',
     email: 'Your email', invalidEmail: 'Enter a valid email address.', message: 'Your message', send: 'Send message', sent: 'Thanks. Your message has been sent.',
     invalid: 'Enter a valid email address and a message of up to 4,000 characters.',
-    error: 'We couldn’t complete your request. Please try again.', home: 'Back to UNIO', privacy: 'Privacy',
+    error: 'We couldn’t complete your request. Please try again.', home: 'Back to UNIO Today', privacy: 'Privacy',
     direct: 'Email Cae directly', subscriber: 'Paid subscribers', checkout: 'Use the email address you used to subscribe.',
-    verify: 'Send verification link', check: 'If this email has an active paid UNIO subscription, we’ll send a verification link.',
+    verify: 'Send verification link', check: 'If this email has an active paid UNIO Today subscription, we’ll send a verification link.',
     expired: 'This link has expired or is invalid. Request a new one.', reveal: 'Show Cae’s email address',
-    subject: 'Verify your UNIO subscriber email', back: 'Send a general message',
+    subject: 'Verify your UNIO Today subscriber email', back: 'Send a general message',
   },
   es: {
-    title: 'Envía un mensaje', intro: 'Usa este formulario para hacer preguntas, dejarnos tus comentarios o compartir algo con UNIO.',
+    title: 'Envía un mensaje', intro: 'Usa este formulario para hacer preguntas, dejarnos tus comentarios o compartir algo con UNIO Today.',
     email: 'Tu correo electrónico', invalidEmail: 'Escribe un correo válido.', message: 'Tu mensaje', send: 'Enviar mensaje', sent: 'Gracias. Tu mensaje fue enviado.',
     invalid: 'Escribe un correo válido y un mensaje de hasta 4.000 caracteres.',
-    error: 'No pudimos completar tu solicitud. Inténtalo de nuevo.', home: 'Volver a UNIO', privacy: 'Privacidad',
+    error: 'No pudimos completar tu solicitud. Inténtalo de nuevo.', home: 'Volver a UNIO Today', privacy: 'Privacidad',
     direct: 'Escríbele directamente a Cae', subscriber: 'Suscriptores de pago', checkout: 'Usa el correo electrónico con el que te suscribiste.',
-    verify: 'Enviar enlace de verificación', check: 'Si este correo tiene una suscripción de pago activa a UNIO, enviaremos un enlace de verificación.',
+    verify: 'Enviar enlace de verificación', check: 'Si este correo tiene una suscripción de pago activa a UNIO Today, enviaremos un enlace de verificación.',
     expired: 'Este enlace no es válido o ya venció. Solicita uno nuevo.', reveal: 'Ver el correo de Cae',
-    subject: 'Verifica tu correo de suscriptor de UNIO', back: 'Enviar un mensaje general',
+    subject: 'Verifica tu correo de suscriptor de UNIO Today', back: 'Enviar un mensaje general',
   },
 };
 
@@ -86,7 +86,7 @@ async function sendEmail(message, idempotencyKey) {
       'Content-Type': 'application/json',
       'Idempotency-Key': idempotencyKey,
     },
-    body: JSON.stringify({ from: 'UNIO <journal@unio.today>', ...message }),
+    body: JSON.stringify({ from: 'UNIO Today <journal@unio.today>', ...message }),
     signal: AbortSignal.timeout(8000),
   });
   if (!response.ok) throw new Error('Contact email request failed');
@@ -114,13 +114,13 @@ export default async function handler(req, res) {
   function page(status, content) {
     return res.status(status).setHeader('Content-Type', 'text/html; charset=utf-8').end(
       `<!doctype html><html lang="${lang}"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-      <title>${title} · UNIO</title><style>
+      <title>${title} · UNIO Today</title><style>
       *{box-sizing:border-box}body{padding:0 1.25rem;margin:8vh auto;max-width:38rem;background:#f4efe6;color:#241e19;font:1.08rem/1.6 system-ui}
       h1,h2{font-family:Georgia,serif;font-weight:normal;line-height:1.15}h1{font-size:clamp(2.4rem,8vw,4rem);margin-bottom:.6em}
       a{color:inherit}label{display:block;margin-top:1rem}input,textarea,button{font:inherit;padding:.65rem;border:1px solid #746456}
       input,textarea{width:100%;background:#fffdf8;color:inherit}textarea{resize:vertical}button{background:#241e19;color:#f4efe6;cursor:pointer;margin-top:1rem}
       .extra{display:none}aside{margin-top:2rem;padding-top:1rem;border-top:1px solid #bbae9e}footer{margin-top:2rem;font-size:.9rem}
-      </style><header><a href="${home}">UNIO</a></header><main><h1>${title}</h1>${content}</main>
+      </style><header><a href="${home}">UNIO Today</a></header><main><h1>${title}</h1>${content}</main>
       <footer><a href="${home}">${t.home}</a> · <a href="${privacy}">${t.privacy}</a></footer></html>`);
   }
 

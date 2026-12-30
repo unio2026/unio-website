@@ -1,6 +1,6 @@
-# UNIO · Cae Schlick’s personal blog
+# UNIO Today · Cae Schlick’s personal blog
 
-> UNIO is the bilingual personal blog of Cae Schlick at unio.today. Cae writes about money, business, films, cars, society, Venezuela, and whatever else he has something to say about.
+> UNIO Today is the bilingual personal blog of Cae Schlick at unio.today. Cae writes about money, business, films, cars, society, Venezuela, and whatever else he has something to say about.
 
 - [Cae’s blog in English](https://unio.today/)
 - [El blog de Cae en español](https://unio.today/es)

@@ -9,8 +9,8 @@ const entities = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '
 const escapeXml = value => value.replace(/[&<>"']/g, character => entities[character]);
 
 const editions = [
-  { lang: 'en', home: '/', folder: '', description: 'New articles from Cae Schlick’s UNIO Journal.' },
-  { lang: 'es', home: '/es', folder: 'es/', description: 'Nuevos artículos del blog UNIO de Cae Schlick.' },
+  { lang: 'en', home: '/', folder: '', description: 'New articles by Cae Schlick at UNIO Today.' },
+  { lang: 'es', home: '/es', folder: 'es/', description: 'Nuevos artículos del blog UNIO Today de Cae Schlick.' },
 ];
 
 for (const { lang, home, folder, description } of editions) {
@@ -42,7 +42,7 @@ for (const { lang, home, folder, description } of editions) {
   writeFileSync(new URL(folder + 'feed.xml', root), `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>UNIO</title>
+    <title>UNIO Today</title>
     <link>${origin}${home}</link>
     <description>${escapeXml(description)}</description>
     <language>${lang}</language>

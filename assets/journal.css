@@ -68,3 +68,7 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outli
 
 .reader-subscribe { margin-top: 1.8em; border-top: 1px solid var(--rule); padding-top: 1em; }
 .reader-subscribe p { margin-bottom: .2em; font-weight: 600; }
+
+/* Publication wordmark: keep the original type, with room for the longer name. */
+.top .logo { text-transform: uppercase; letter-spacing: .18em; white-space: nowrap; }
+@media (max-width: 360px) { .top .logo { font-size: 1.2rem; letter-spacing: .13em; } }

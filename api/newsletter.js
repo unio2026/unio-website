@@ -3,8 +3,8 @@ import { createHmac, timingSafeEqual } from 'node:crypto';
 const origin = 'https://unio.today';
 const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const copy = {
-  en: { title: 'Free UNIO email updates', email: 'Email address', join: 'Send confirmation email', check: 'Check your inbox for a confirmation link.', confirm: 'Confirm my subscription', done: 'You’re subscribed to UNIO email updates.', bad: 'This link is invalid or expired. Start a new signup.', error: 'Something went wrong. Please try again.', consent: 'Get an email when new writing is published. Unsubscribe at any time.', privacy: 'Privacy', home: 'Back to UNIO' },
-  es: { title: 'Avisos gratis de UNIO', email: 'Correo electrónico', join: 'Enviar correo de confirmación', check: 'Revisa tu bandeja de entrada para confirmar.', confirm: 'Confirmar mi suscripción', done: 'Ya estás en la lista de avisos de UNIO.', bad: 'Este enlace no es válido o ya venció. Vuelve a registrarte.', error: 'Algo salió mal. Inténtalo de nuevo.', consent: 'Recibe un correo cuando se publique algo nuevo. Puedes cancelar cuando quieras.', privacy: 'Privacidad', home: 'Volver a UNIO' },
+  en: { title: 'Free UNIO Today email updates', email: 'Email address', join: 'Send confirmation email', check: 'Check your inbox for a confirmation link.', confirm: 'Confirm my subscription', done: 'You’re subscribed to UNIO Today email updates.', bad: 'This link is invalid or expired. Start a new signup.', error: 'Something went wrong. Please try again.', consent: 'Get an email when new writing is published. Unsubscribe at any time.', privacy: 'Privacy', home: 'Back to UNIO Today' },
+  es: { title: 'Avisos gratis de UNIO Today', email: 'Correo electrónico', join: 'Enviar correo de confirmación', check: 'Revisa tu bandeja de entrada para confirmar.', confirm: 'Confirmar mi suscripción', done: 'Ya estás en la lista de avisos de UNIO Today.', bad: 'Este enlace no es válido o ya venció. Vuelve a registrarte.', error: 'Algo salió mal. Inténtalo de nuevo.', consent: 'Recibe un correo cuando se publique algo nuevo. Puedes cancelar cuando quieras.', privacy: 'Privacidad', home: 'Volver a UNIO Today' },
 };
 
 function signature(payload) {
@@ -90,7 +90,7 @@ export default async function handler(req, res) {
     const payload = Buffer.from(JSON.stringify({ email, lang, exp: (hour + 24) * 3600000 })).toString('base64url');
     const token = payload + '.' + signature(payload);
     const sent = await resend('/emails', {
-      from: 'UNIO <journal@unio.today>', to: [email], subject: t.confirm,
+      from: 'UNIO Today <journal@unio.today>', to: [email], subject: t.confirm,
       text: t.confirm + '\n\n' + origin + action + '&token=' + token,
     }, 'newsletter-confirm/' + signature(payload));
     if (!sent.ok) throw Error('Resend confirmation email failed');
