@@ -72,3 +72,23 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outli
 /* Publication wordmark: keep the original type, with room for the longer name. */
 .top .logo { text-transform: uppercase; letter-spacing: .18em; white-space: nowrap; }
 @media (max-width: 360px) { .top .logo { font-size: 1.2rem; letter-spacing: .13em; } }
+
+/* Editorial polish: stronger nameplate and quieter, readable article typography. */
+.top .logo { font-size: clamp(1.45rem, 2.5vw, 2rem); letter-spacing: .14em; line-height: 1.15; }
+.top .links a { min-height: 44px; display: inline-flex; align-items: center; }
+.issue-header { padding-block: clamp(25px, 4vw, 52px) 22px; }
+.issue-header h1 { font-size: clamp(2.25rem, 5.7vw, 4.8rem); line-height: 1.07; text-wrap: balance; overflow-wrap: break-word; }
+.issue-header .intro { line-height: 1.48; }
+.article { font-size: clamp(1.125rem, 2.1vw, 1.25rem); line-height: 1.72; overflow-wrap: break-word; }
+.article h2 { font-size: clamp(1.5rem, 3vw, 2rem); letter-spacing: -.015em; }
+.article h3 { font-size: clamp(1.3rem, 2.5vw, 1.6rem); }
+.article img { max-width: 100%; height: auto; }
+.reader-subscribe .read { min-height: 44px; display: inline-flex; align-items: center; }
+@media (max-width: 520px) {
+  .top:not(.front .top) { gap: 0 12px; }
+  .top:not(.front .top) .links { width: 100%; gap: 0 14px; font-size: .88rem; }
+  .issue-header { padding-top: 24px; }
+  .issue-header h1 { letter-spacing: -.035em; }
+  .article { width: min(680px, 90%); }
+}
+@media (max-width: 360px) { .top .logo { font-size: 1.3rem; letter-spacing: .11em; } }

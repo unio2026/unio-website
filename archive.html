@@ -40,11 +40,15 @@
 <main class="page" id="main">
   <div class="archive-heading"><h1>Archive</h1><p>Previous writing from UNIO Today.</p></div>
   <section class="archive archive-page" aria-label="Archive">
-    <div class="entry-list">
+    <div class="archive-filter" data-archive-filter hidden>
+      <div class="archive-topics" role="group" aria-label="Filter by topic"></div>
+      <p class="archive-results" role="status" aria-live="polite"></p>
+    </div>
+    <div class="entry-list" id="archive-entries">
 <article class="entry">
     <img class="entry-cover" src="/assets/covers/are-the-great-powers-dividing-the-world-again-960.webp" srcset="/assets/covers/are-the-great-powers-dividing-the-world-again-480.webp 480w, /assets/covers/are-the-great-powers-dividing-the-world-again-960.webp 960w" sizes="(max-width: 495px) 90vw, (max-width: 740px) 44vw, 355px" width="960" height="640" alt="A worn globe on a wooden windowsill, with lights on in the apartments across the street." loading="lazy" decoding="async">
 
-      <div class="meta"><time datetime="2026-12-30">30 December 2026</time> · Opinion</div>
+      <div class="meta"><time datetime="2026-12-30">30 December 2026</time> · <span data-archive-topic="world">World affairs</span></div>
       <h3><a href="/journal/are-the-great-powers-dividing-the-world-again">Are the Great Powers Dividing the World Again?</a></h3>
       <p>What do Venezuela, Cuba, Ukraine and Taiwan have in common? Each sits in the shadow of a great power. Who gets to decide what happens there?</p>
       <a class="read" href="/journal/are-the-great-powers-dividing-the-world-again">Read the article</a>
@@ -53,7 +57,7 @@
 <article class="entry">
     <img class="entry-cover" src="/assets/covers/the-king-i-aspire-to-be-960.webp" srcset="/assets/covers/the-king-i-aspire-to-be-480.webp 480w, /assets/covers/the-king-i-aspire-to-be-960.webp 960w" sizes="(max-width: 495px) 90vw, (max-width: 740px) 44vw, 355px" width="960" height="640" alt="A partly carved wooden chess king stands among wood shavings beside a carving tool on a workbench." loading="lazy" decoding="async">
 
-      <div class="meta"><time datetime="2026-12-27">27 December 2026</time> · From Cae</div>
+      <div class="meta"><time datetime="2026-12-27">27 December 2026</time> · <span data-archive-topic="life">Life &amp; ideas</span></div>
       <h3><a href="/journal/the-king-i-aspire-to-be">The King I Aspire to Be</a></h3>
       <p>On self-mastery, responsibility and bringing order out of chaos.</p>
       <a class="read" href="/journal/the-king-i-aspire-to-be">Read the article</a>
@@ -62,7 +66,7 @@
 <article class="entry">
     <img class="entry-cover" src="/assets/covers/when-did-we-stop-being-bored-960.webp" srcset="/assets/covers/when-did-we-stop-being-bored-480.webp 480w, /assets/covers/when-did-we-stop-being-bored-960.webp 960w" sizes="(max-width: 495px) 90vw, (max-width: 740px) 44vw, 355px" width="960" height="640" alt="A person looks out of a rainy waiting-room window, with a phone resting on the next chair." loading="lazy" decoding="async">
 
-      <div class="meta"><time datetime="2026-12-25">25 December 2026</time> · From Cae</div>
+      <div class="meta"><time datetime="2026-12-25">25 December 2026</time> · <span data-archive-topic="life">Life &amp; ideas</span></div>
       <h3><a href="/journal/when-did-we-stop-being-bored">When Did We Stop Being Bored?</a></h3>
       <p>What happens when every quiet moment becomes an opportunity to consume something?</p>
       <a class="read" href="/journal/when-did-we-stop-being-bored">Read the article</a>
@@ -70,7 +74,7 @@
 </article>
 <article class="entry">
     <img class="entry-cover" src="/assets/covers/convenience-subscription-960.webp" srcset="/assets/covers/convenience-subscription-480.webp 480w, /assets/covers/convenience-subscription-960.webp 960w" sizes="(max-width: 495px) 90vw, (max-width: 740px) 44vw, 355px" width="960" height="640" alt="A vinyl record in its paper sleeve beside a smartphone on a wooden table." loading="lazy" decoding="async">
-      <div class="meta"><time datetime="2026-12-22">22 December 2026</time> · From Cae</div>
+      <div class="meta"><time datetime="2026-12-22">22 December 2026</time> · <span data-archive-topic="money">Money &amp; society</span></div>
       <h3><a href="/journal/when-did-convenience-become-a-subscription">When Did Convenience Become a Subscription?</a></h3>
       <p>We used to buy things. Increasingly, we pay for permission to keep using them.</p>
       <a class="read" href="/journal/when-did-convenience-become-a-subscription">Read the article</a>
@@ -82,7 +86,7 @@
 
 <article class="entry">
     <img class="entry-cover" src="/assets/covers/some-passions-begin-before-we-know-why-944.webp" width="960" height="640" alt="A cinematic image of a Guards Red Porsche 944 Turbo at sunset." loading="lazy" decoding="async">
-<div class="meta"><time datetime="2026-12-14">14 December 2026</time> · From Cae</div>
+<div class="meta"><time datetime="2026-12-14">14 December 2026</time> · <span data-archive-topic="cars">Cars</span></div>
       <h3><a href="/journal/some-passions-begin-before-we-know-why">Some Passions Begin Before We Know Why</a></h3>
       <p>On cars, childhood memories, and the beautiful way life sometimes comes full circle.</p>
       <a class="read" href="/journal/some-passions-begin-before-we-know-why">Read the article</a>
@@ -92,7 +96,7 @@
 
       
       <article class="entry"><img class="entry-cover" src="/assets/covers/what-i-owe-you-as-a-reader-960.webp" srcset="/assets/covers/what-i-owe-you-as-a-reader-480.webp 480w, /assets/covers/what-i-owe-you-as-a-reader-960.webp 960w" sizes="(max-width: 495px) 90vw, (max-width: 740px) 44vw, 355px" width="960" height="640" alt="Two ceramic cups and an open notebook on a table by the window" loading="lazy" decoding="async">
-            <div class="meta"><time datetime="2026-11-30">30 November 2026</time> · From Cae</div>
+            <div class="meta"><time datetime="2026-11-30">30 November 2026</time> · <span data-archive-topic="life">Life &amp; ideas</span></div>
             <h3><a href="/journal/what-i-owe-you-as-a-reader">What I owe you as a reader</a></h3>
             <p>You give me a few minutes of your day. What should you get back?</p>
             <a class="read" href="/journal/what-i-owe-you-as-a-reader">Read the article</a>
@@ -107,6 +111,7 @@
 <div class="footer-socials"><div class="footer-social-group"><span>UNIO Today</span><a class="footer-social-link" href="https://www.instagram.com/unio.pal/" aria-label="UNIO Today on Instagram" title="UNIO Today on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg></a><a class="footer-social-link" href="https://www.tiktok.com/@its.unio.pal" aria-label="UNIO Today on TikTok" title="UNIO Today on TikTok"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2h3a5 5 0 0 0 5 5v3a8 8 0 0 1-5-1.75V16a6 6 0 1 1-6-6h1v3h-1a3 3 0 1 0 3 3V2Z"/></svg></a></div><div class="footer-social-group"><span>Cae</span><a class="footer-social-link" href="https://www.instagram.com/h.v.s.cae/" aria-label="Cae on Instagram" title="Cae on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/></svg></a><a class="footer-social-link" href="https://www.tiktok.com/@h.v.s.cae" aria-label="Cae on TikTok" title="Cae on TikTok"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 2h3a5 5 0 0 0 5 5v3a8 8 0 0 1-5-1.75V16a6 6 0 1 1-6-6h1v3h-1a3 3 0 1 0 3 3V2Z"/></svg></a></div></div>
 </footer>
 <script type="module" src="/assets/journal-language.js"></script>
+<script type="module" src="/assets/archive-filter.js"></script>
 </body>
 </html>
 
