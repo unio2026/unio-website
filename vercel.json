@@ -189,6 +189,14 @@
     {
       "source": "/es/journal/the-king-i-aspire-to-be",
       "destination": "/es/journal/the-king-i-aspire-to-be.html"
+    },
+    {
+      "source": "/journal/are-the-great-powers-dividing-the-world-again",
+      "destination": "/journal/are-the-great-powers-dividing-the-world-again.html"
+    },
+    {
+      "source": "/es/journal/vuelven-las-grandes-potencias-a-repartirse-el-mundo",
+      "destination": "/es/journal/vuelven-las-grandes-potencias-a-repartirse-el-mundo.html"
     }
   ],
   "redirects": [
