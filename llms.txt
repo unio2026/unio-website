@@ -7,6 +7,24 @@
 - [Support the blog](https://unio.today/#subscribe): Optional £5 monthly subscription.
 - [Privacy notice](https://unio.today/privacy.html)
 
+## Journal articles
+
+- [English archive](https://unio.today/archive)
+- [Archivo en español](https://unio.today/es/archive)
+
+- [The King I Aspire to Be](https://unio.today/journal/the-king-i-aspire-to-be) · [Español](https://unio.today/es/journal/the-king-i-aspire-to-be)
+- [When Did We Stop Being Bored?](https://unio.today/journal/when-did-we-stop-being-bored) · [Español](https://unio.today/es/journal/when-did-we-stop-being-bored)
+- [When Did Convenience Become a Subscription?](https://unio.today/journal/when-did-convenience-become-a-subscription) · [Español](https://unio.today/es/journal/when-did-convenience-become-a-subscription)
+- [Nothing to Hide.](https://unio.today/journal/nothing-to-hide) · [Español](https://unio.today/es/journal/nothing-to-hide)
+- [Consumer Power: The Economic Force Behind UNIO](https://unio.today/journal/consumer-power-the-economic-force-behind-unio) · [Español](https://unio.today/es/journal/consumer-power-the-economic-force-behind-unio)
+- [Some Passions Begin Before We Know Why](https://unio.today/journal/some-passions-begin-before-we-know-why) · [Español](https://unio.today/es/journal/some-passions-begin-before-we-know-why)
+- [Go Ahead, Be Selfish.](https://unio.today/journal/go-ahead-be-selfish) · [Español](https://unio.today/es/journal/go-ahead-be-selfish)
+- [Put Your Money to Work. Literally.](https://unio.today/journal/put-your-money-to-work-literally) · [Español](https://unio.today/es/journal/put-your-money-to-work-literally)
+- [What if we shared what was left?](https://unio.today/journal/how-much-profit-should-unio-keep) · [Español](https://unio.today/es/journal/how-much-profit-should-unio-keep)
+- [What I owe you as a reader](https://unio.today/journal/what-i-owe-you-as-a-reader) · [Español](https://unio.today/es/journal/what-i-owe-you-as-a-reader)
+- [You Keep the Economy Moving. Where Does Your Share Go?](https://unio.today/journal/you-keep-the-economy-moving) · [Español](https://unio.today/es/journal/you-keep-the-economy-moving)
+- [I Don't Hate Profit. I Hate What We've Allowed It to Become.](https://unio.today/journal/i-dont-hate-profit) · [Español](https://unio.today/es/journal/i-dont-hate-profit)
+
 ## The UNIO project
 
 - [What is UNIO?](https://unio.today/about.html): Clear explanation of the purpose, proposed model, non-extraction principle and development stage.
@@ -26,7 +44,7 @@
 - People should benefit from the value they help create.
 - Customers and workers both contribute to business success.
 - UNIO aims to reinvest in services and distribute qualifying profits among participants, rather than extract profits solely for ownership.
-- A proposed, not yet operational, allocation is 50% of distributable profits to participating customers by qualifying spending and 50% to workers by qualifying hours.
+- Proposed allocations are subject to development; consult the current public project pages for details.
 - Wages are separate from any proposed workforce profit share.
 - The system is intended to operate commercially, without requiring boycotts or allegiance to a political ideology.
 
