@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {calculate} from '../assets/tools-math.js';
+test('ownership includes resale, running costs and setup fee',()=>{const r=calculate('ownership',{price:600,resale:200,upkeep:5,subscription:25,setup:10,months:36});assert.equal(r.owned,580);assert.equal(r.subscribed,910);assert.equal(r.difference,330);});
+test('ownership can cost more, less, or tie',()=>{assert.equal(calculate('ownership',{price:100,resale:0,upkeep:0,subscription:10,setup:0,months:10}).difference,0);assert.equal(calculate('ownership',{price:300,resale:0,upkeep:0,subscription:10,setup:0,months:10}).difference,-200);});
+test('consumer redirection represents existing spend',()=>{const r=calculate('consumer',{people:1000,spend:300,redirect:25});assert.equal(r.annual,900000);assert.equal(r.personal,75);assert.equal(r.total,300000);});
+test('UNIO allocates pools equally after retained surplus',()=>{const r=calculate('unio',{surplus:200000,retain:20,capital:1000000,ownCapital:1000,hours:100000,ownHours:1800});assert.equal(r.retained,40000);assert.equal(r.pool,80000);assert.equal(r.capitalShare,80);assert.equal(r.workerShare,1440);assert.equal(r.personal,1520);});
+test('UNIO prevents a share exceeding the total',()=>{assert.throws(()=>calculate('unio',{surplus:100,retain:20,capital:100,ownCapital:101,hours:0,ownHours:0}),RangeError);assert.throws(()=>calculate('unio',{surplus:100,retain:21,capital:0,ownCapital:0,hours:0,ownHours:0}),RangeError);});
+test('work time uses 52 weeks per year and supports shortfalls',()=>{const r=calculate('time',{income:1000,week:40,housing:500,food:250,transport:200,other:150});assert.ok(Math.abs(r.total/r.monthlyHours-1.1)<1e-10);assert.ok(r.remaining<0);});
+test('invalid and zero wage inputs reject',()=>{assert.throws(()=>calculate('time',{income:0,week:40,housing:500,food:250,transport:200,other:150}),RangeError);assert.throws(()=>calculate('consumer',{people:2,spend:50,redirect:101}),RangeError);});

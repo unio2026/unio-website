@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora de horas de trabajo para pagar gastos | UNIO</title>
+<meta name="description" content="Convierte tus gastos cotidianos en las horas de trabajo remunerado necesarias para pagarlos.">
+<link rel="canonical" href="https://unio.today/es/herramientas/calculadora-de-tiempo-de-trabajo">
+<link rel="alternate" hreflang="en" href="https://unio.today/tools/work-time-calculator">
+<link rel="alternate" hreflang="es" href="https://unio.today/es/herramientas/calculadora-de-tiempo-de-trabajo">
+<link rel="alternate" hreflang="x-default" href="https://unio.today/tools/work-time-calculator">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Calculadora de horas de trabajo para pagar gastos | UNIO">
+<meta property="og:description" content="Convierte tus gastos cotidianos en las horas de trabajo remunerado necesarias para pagarlos.">
+<meta property="og:url" content="https://unio.today/es/herramientas/calculadora-de-tiempo-de-trabajo">
+<meta property="og:locale" content="es_419">
+<meta property="og:image" content="https://unio.today/assets/coastal-road.jpg">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/assets/journal.css">
+<link rel="stylesheet" href="/assets/journal-front.css">
+<link rel="stylesheet" href="/assets/tools.css">
+<script defer src="/_vercel/insights/script.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"¿Adónde va tu tiempo?","description":"Convierte tus gastos cotidianos en las horas de trabajo remunerado necesarias para pagarlos.","url":"https://unio.today/es/herramientas/calculadora-de-tiempo-de-trabajo","inLanguage":"es","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","offers":{"@type":"Offer","price":"0","priceCurrency":"GBP"}}</script>
+</head>
+<body class="tools-page">
+<a class="journal-skip" href="#main">Saltar al contenido</a>
+<header class="top">
+  <a class="logo" href="/es">UNIO</a>
+  <nav class="links" aria-label="Navegación principal">
+    <a href="/es">Diario</a>
+    <a href="/es/archive">Archivo</a>
+    <a href="/es/herramientas" >Herramientas</a>
+    <a href="/unio-es">UNIO</a>
+    <a href="/tools/work-time-calculator" hreflang="en" lang="en">English</a>
+  </nav>
+</header><main class="page" id="main">
+  <header class="tool-head"><a class="read" href="/es/herramientas">← Todas las herramientas</a><h1>¿Adónde va tu tiempo?</h1><p class="intro">Convierte tus gastos cotidianos en las horas de trabajo remunerado necesarias para pagarlos.</p></header>
+  <div class="tool-workspace">
+<form id="calculator" class="tool-inputs" data-kind="time">
+  <h2>Tus valores</h2>
+  <div class="tool-fields">
+    <div class="tool-field"><label for="currency">Moneda (sin conversión)</label><select id="currency"><option value="GBP" selected>GBP</option><option value="USD">USD</option><option value="EUR">EUR</option><option value="CAD">CAD</option><option value="AUD">AUD</option><option value="MXN">MXN</option><option value="ARS">ARS</option><option value="BRL">BRL</option><option value="CLP">CLP</option><option value="COP">COP</option><option value="PEN">PEN</option><option value="VES">VES</option><option value="JPY">JPY</option><option value="INR">INR</option><option value="ZAR">ZAR</option><option value="CHF">CHF</option><option value="NZD">NZD</option><option value="SEK">SEK</option><option value="NOK">NOK</option></select></div>
+    <div class="tool-field"><label for="income">Ingreso neto mensual</label><input id="income" name="income" type="number" inputmode="decimal" min="1" max="100000000" step="0.01" value="2200" required></div>
+    <div class="tool-field"><label for="week">Horas de trabajo pagadas por semana</label><input id="week" name="week" type="number" inputmode="decimal" min="0.1" max="168" step="0.1" value="40" required></div>
+    <div class="tool-field"><label for="housing">Vivienda y servicios al mes</label><input id="housing" name="housing" type="number" inputmode="decimal" min="0" max="100000000" step="0.01" value="850" required></div>
+    <div class="tool-field"><label for="food">Alimentación al mes</label><input id="food" name="food" type="number" inputmode="decimal" min="0" max="100000000" step="0.01" value="300" required></div>
+    <div class="tool-field"><label for="transport">Transporte al mes</label><input id="transport" name="transport" type="number" inputmode="decimal" min="0" max="100000000" step="0.01" value="200" required></div>
+    <div class="tool-field"><label for="other">Otros gastos mensuales</label><input id="other" name="other" type="number" inputmode="decimal" min="0" max="100000000" step="0.01" value="250" required></div>
+  </div>
+  <div class="tool-controls"><button type="reset" class="secondary">Restablecer valores</button></div>
+</form>
+<section class="tool-results" aria-labelledby="result-title"><h2 id="result-title">Tiempo de trabajo remunerado</h2><div id="tool-results" role="status" aria-live="polite"><p class="result-empty">Activa JavaScript para calcular los resultados.</p></div></section>
+  </div>
+  <p class="tool-note">Usa el ingreso neto estimado por hora: ingreso mensual × 12 ÷ (horas pagadas semanales × 52). Es una equivalencia de tiempo, no una recomendación de gasto. Excluye trabajo no remunerado y desplazamientos salvo que se incluyan en tus horas. Los valores que introduzcas se calculan en tu navegador y no se envían a UNIO.</p>
+<div class="tool-controls"><button type="button" class="secondary" data-share>Compartir herramienta</button><span class="poll-status" role="status" data-share-status></span></div>
+<div class="tool-related"><a href="/es/herramientas">Explorar otras herramientas</a></div>
+</main>
+<script type="module" src="/assets/tools.js"></script>
+
+<footer class="footer">UNIO · <a href="/privacidad.html">Privacidad</a> · <a href="/es">Volver al diario</a></footer>
+</body></html>

@@ -197,6 +197,54 @@
     {
       "source": "/es/journal/vuelven-las-grandes-potencias-a-repartirse-el-mundo",
       "destination": "/es/journal/vuelven-las-grandes-potencias-a-repartirse-el-mundo.html"
+    },
+    {
+      "source": "/tools/ownership-calculator",
+      "destination": "/tools/ownership-calculator.html"
+    },
+    {
+      "source": "/es/herramientas/calculadora-de-propiedad",
+      "destination": "/es/herramientas/calculadora-de-propiedad.html"
+    },
+    {
+      "source": "/tools/consumer-power",
+      "destination": "/tools/consumer-power.html"
+    },
+    {
+      "source": "/es/herramientas/poder-del-consumidor",
+      "destination": "/es/herramientas/poder-del-consumidor.html"
+    },
+    {
+      "source": "/tools/unio-simulator",
+      "destination": "/tools/unio-simulator.html"
+    },
+    {
+      "source": "/es/herramientas/simulador-unio",
+      "destination": "/es/herramientas/simulador-unio.html"
+    },
+    {
+      "source": "/tools/work-time-calculator",
+      "destination": "/tools/work-time-calculator.html"
+    },
+    {
+      "source": "/es/herramientas/calculadora-de-tiempo-de-trabajo",
+      "destination": "/es/herramientas/calculadora-de-tiempo-de-trabajo.html"
+    },
+    {
+      "source": "/tools/daily-question",
+      "destination": "/tools/daily-question.html"
+    },
+    {
+      "source": "/es/herramientas/pregunta-del-dia",
+      "destination": "/es/herramientas/pregunta-del-dia.html"
+    },
+    {
+      "source": "/tools",
+      "destination": "/tools.html"
+    },
+    {
+      "source": "/es/herramientas",
+      "destination": "/es/herramientas.html"
     }
   ],
   "redirects": [

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UNIO Profit-Sharing Simulator | UNIO</title>
+<meta name="description" content="Explore how a hypothetical surplus could be distributed between eligible capital participants and workers.">
+<link rel="canonical" href="https://unio.today/tools/unio-simulator">
+<link rel="alternate" hreflang="en" href="https://unio.today/tools/unio-simulator">
+<link rel="alternate" hreflang="es" href="https://unio.today/es/herramientas/simulador-unio">
+<link rel="alternate" hreflang="x-default" href="https://unio.today/tools/unio-simulator">
+<meta property="og:type" content="website">
+<meta property="og:title" content="UNIO Profit-Sharing Simulator | UNIO">
+<meta property="og:description" content="Explore how a hypothetical surplus could be distributed between eligible capital participants and workers.">
+<meta property="og:url" content="https://unio.today/tools/unio-simulator">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://unio.today/assets/coastal-road.jpg">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/assets/journal.css">
+<link rel="stylesheet" href="/assets/journal-front.css">
+<link rel="stylesheet" href="/assets/tools.css">
+<script defer src="/_vercel/insights/script.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"UNIO Simulator","description":"Explore how a hypothetical surplus could be distributed between eligible capital participants and workers.","url":"https://unio.today/tools/unio-simulator","inLanguage":"en","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","offers":{"@type":"Offer","price":"0","priceCurrency":"GBP"}}</script>
+</head>
+<body class="tools-page">
+<a class="journal-skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="logo" href="/">UNIO</a>
+  <nav class="links" aria-label="Main navigation">
+    <a href="/">Journal</a>
+    <a href="/archive">Archive</a>
+    <a href="/tools" >Tools</a>
+    <a href="/unio">UNIO</a>
+    <a href="/es/herramientas/simulador-unio" hreflang="es" lang="es">Español</a>
+  </nav>
+</header><main class="page" id="main">
+  <header class="tool-head"><a class="read" href="/tools">← All tools</a><h1>UNIO Simulator</h1><p class="intro">Explore how a hypothetical surplus could be distributed between eligible capital participants and workers.</p></header>
+  <div class="tool-workspace">
+<form id="calculator" class="tool-inputs" data-kind="unio">
+  <h2>Your inputs</h2>
+  <div class="tool-fields">
+    <div class="tool-field"><label for="currency">Currency (no conversion)</label><select id="currency"><option value="GBP" selected>GBP</option><option value="USD">USD</option><option value="EUR">EUR</option><option value="CAD">CAD</option><option value="AUD">AUD</option><option value="MXN">MXN</option><option value="ARS">ARS</option><option value="BRL">BRL</option><option value="CLP">CLP</option><option value="COP">COP</option><option value="PEN">PEN</option><option value="VES">VES</option><option value="JPY">JPY</option><option value="INR">INR</option><option value="ZAR">ZAR</option><option value="CHF">CHF</option><option value="NZD">NZD</option><option value="SEK">SEK</option><option value="NOK">NOK</option></select></div>
+    <div class="tool-field"><label for="surplus">Combined surplus after expenses and obligations</label><input id="surplus" name="surplus" type="number" inputmode="decimal" min="0" max="1000000000" step="0.01" value="200000" required></div>
+    <div class="tool-field"><label for="retain">Retained for planned expansion (%)</label><input id="retain" name="retain" type="number" inputmode="numeric" min="0" max="20" step="1" value="20" required></div>
+    <div class="tool-field"><label for="capital">Total eligible capital participation units</label><input id="capital" name="capital" type="number" inputmode="decimal" min="0" max="1000000000" step="0.01" value="1000000" required></div>
+    <div class="tool-field"><label for="ownCapital">Your eligible capital participation units</label><input id="ownCapital" name="ownCapital" type="number" inputmode="decimal" min="0" max="1000000000" step="0.01" value="1000" required></div>
+    <div class="tool-field"><label for="hours">Total eligible workforce hours</label><input id="hours" name="hours" type="number" inputmode="decimal" min="0" max="1000000000" step="0.01" value="100000" required></div>
+    <div class="tool-field"><label for="ownHours">Your eligible hours worked</label><input id="ownHours" name="ownHours" type="number" inputmode="decimal" min="0" max="1000000000" step="0.01" value="1800" required></div>
+  </div>
+  <div class="tool-controls"><button type="reset" class="secondary">Reset inputs</button></div>
+</form>
+<section class="tool-results" aria-labelledby="result-title"><h2 id="result-title">Illustrative distribution</h2><div id="tool-results" role="status" aria-live="polite"><p class="result-empty">Enable JavaScript to calculate results.</p></div></section>
+  </div>
+  <p class="tool-note">Illustration of the published proposal: retain up to 20% of surplus for planned expansion only as needed, then split the remainder equally between eligible capital participants and workers. A participant’s share is proportional to their eligible units or hours. Wages are separate. This is not a live financial statement, offer, membership entitlement or promise of income. Actual eligibility, provisions and results may differ. Your input values are calculated in your browser and are not sent to UNIO.</p>
+<div class="tool-controls"><button type="button" class="secondary" data-share>Share this tool</button><span class="poll-status" role="status" data-share-status></span></div>
+<div class="tool-related"><a href="/journal/how-much-profit-should-unio-keep">Read the journal: How Much Profit Should UNIO Keep?</a><a href="/tools">Explore other tools</a></div>
+</main>
+<script type="module" src="/assets/tools.js"></script>
+
+<footer class="footer">UNIO · <a href="/privacy.html">Privacy</a> · <a href="/">Back to the journal</a></footer>
+</body></html>
